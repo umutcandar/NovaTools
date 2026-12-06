@@ -1,0 +1,4 @@
+97 browser tools; 10 localized landing pages; 28 tools held back; no server or ads; publish=False
+PASS QR independent decoder
+PASS two-page raster text PDF, valid page images
+PASS 3-page JPEG PDF, page order and pixel checks

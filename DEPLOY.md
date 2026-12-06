@@ -23,3 +23,25 @@ Read V19.md. The static package has 97 tools, 10 locales and localized policy co
 
 ## V20
 See V20.md, LICENSE-REVIEW.md and GROWTH-PLAN.md. New public build script and separate public template must not replace default preview until operator review. No active advertising/analytics, verified owner information or live domain bundled. Use `NOVA_CHROMIUM=/usr/bin/chromium` only when that executable exists; CI installs Playwright Chromium. OCR selectable models need the 10 relevant Tesseract language packs. Release logs are local test results, not commercial clearance.
+
+## V21
+See V21.md. Static preview now includes 98 browser tools; local HEIF requires installed libheif CLI. Full local video-to-WAV remains available. No deployment or new GitHub push.
+
+V22: Run `python tests/v22_priority_browser.py` for CSV, MIME, stale-output and locale regression checks. See V22.md.
+
+## V24 document studio (localhost only)
+After installing `requirements.txt` and the system prerequisites, run `python release/full_preview.py`. Use the advanced panels on PDF to Word (including PowerPoint), PDF to Excel, Watermark, Compress, Reverse PDF and Office conversion. The visual organizer supports at most 30 pages. The new Office batch accepts at most five documents. Encrypted Office files remain unsupported. The public static output intentionally excludes these local-only tools. Never deploy `server.py` as a public web service.
+
+## V26 document studio
+
+See `V26.md` for actual supported operations and limitations. `sandbox/` is an experimental, unverified worker-only Docker design, not a public service or a deployment configuration. Do not publish the document worker without independent runtime isolation, license, dependency and security review. The static package excludes all V26 document worker features.
+
+
+V27: `document_next.py` contains four experimental local-only actions. Do not publish the document worker. OCR redaction reconstructs text from masked images; Office edits are not redaction. Read V27.md for limitations. Docker image remains unverified.
+
+V30 formula mode and edited slide previews remain localhost-only. The formula subset is not a full Excel implementation; unsupported workbooks are rejected, cached values are recalculated within the supported subset, and full recalculation is requested on open. Undo/redo is session-only. See V30.md.
+
+V31 Word conversion uses local LibreOffice and font families installed on the host (Liberation, DejaVu, Carlito, Caladea). The positioned-text mode validates a local round-trip; unsupported geometry is rejected. Do not interpret output diagnostics as exact Word rendering or PDF/A compliance. The worker image is still experimental. See V31.md.
+
+## V32
+See V32.md for the development-only Word/PDF tools, batch conversions and PDF/A candidate. Do not publish the document server.

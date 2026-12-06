@@ -1,0 +1,14 @@
+98 tools; 10 localized landing pages; 27 tools held back; local server mode=False; ads disabled; publish=False
+{
+  "ok": true,
+  "mode": "preview",
+  "html_pages": 994,
+  "indexable_pages": 0,
+  "files": 1016,
+  "total_bytes": 3874573,
+  "errors": [],
+  "limitations": [
+    "Offline artifact audit only",
+    "No live HTTP(S), accessibility, security penetration or advertising approval verified"
+  ]
+}

@@ -1,0 +1,26 @@
+test_catalog (test_v18_full_local.FullLocalTests.test_catalog) ... 127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-tr.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-de.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-fr.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-es.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-pt.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-it.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-ar.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-ru.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /index-hi.html 200
+ok
+test_localized_pdf (test_v18_full_local.FullLocalTests.test_localized_pdf) ... 127.0.0.1 - - [05/Dec/2026 22:43:24] GET /split.fr.html 200
+127.0.0.1 - - [05/Dec/2026 22:43:24] POST /pdf-local/split 200
+ok
+test_no_public_full (test_v18_full_local.FullLocalTests.test_no_public_full) ... ok
+test_security (test_v18_full_local.FullLocalTests.test_security) ... 127.0.0.1 - - [05/Dec/2026 22:43:24] code 404, message Not Found
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /server.py 404
+127.0.0.1 - - [05/Dec/2026 22:43:24] code 403, message Forbidden
+127.0.0.1 - - [05/Dec/2026 22:43:24] GET /split.fr.html 403
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.848s
+
+OK
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False

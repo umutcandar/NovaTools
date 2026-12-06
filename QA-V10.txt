@@ -1,0 +1,38 @@
+test_ocr (test_extra.Tests.test_ocr) ... ok
+test_zip (test_extra.Tests.test_zip) ... ok
+test_formats (test_media.Media.test_formats) ... ok
+test_formats (test_office.OfficeTests.test_formats) ... ok
+test_reject (test_office.OfficeTests.test_reject) ... ok
+test_invalid_pdf (test_v10.Integration.test_invalid_pdf) ... 127.0.0.1 - - [05/Dec/2026 19:59:54] code 422, message Conversion failed
+127.0.0.1 - - [05/Dec/2026 19:59:54] "POST /convert?src=.pdf&dst=.docx HTTP/1.1" 422 -
+ok
+test_multifile_zip_rejected (test_v10.Integration.test_multifile_zip_rejected) ... 127.0.0.1 - - [05/Dec/2026 19:59:54] code 422, message Conversion failed
+127.0.0.1 - - [05/Dec/2026 19:59:54] "POST /convert?src=.zip&dst=.bin HTTP/1.1" 422 -
+ok
+test_pages (test_v10.Integration.test_pages) ... 127.0.0.1 - - [05/Dec/2026 19:59:54] "GET /pdf-word.html HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 19:59:54] "GET /zip-create.html HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 19:59:54] "GET /zip-extract.html HTTP/1.1" 200 -
+ok
+test_pdf_text (test_v10.Integration.test_pdf_text) ... 127.0.0.1 - - [05/Dec/2026 19:59:54] "POST /convert?src=.pdf&dst=.txt HTTP/1.1" 200 -
+ok
+test_pdf_word (test_v10.Integration.test_pdf_word) ... 127.0.0.1 - - [05/Dec/2026 19:59:54] "POST /convert?src=.pdf&dst=.docx HTTP/1.1" 200 -
+ok
+test_turkish_ocr (test_v10.Integration.test_turkish_ocr) ... 127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.png&dst=.txt HTTP/1.1" 200 -
+ok
+test_unsafe_zip (test_v10.Integration.test_unsafe_zip) ... 127.0.0.1 - - [05/Dec/2026 19:59:55] code 422, message Conversion failed
+127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.zip&dst=.bin HTTP/1.1" 422 -
+127.0.0.1 - - [05/Dec/2026 19:59:55] code 422, message Conversion failed
+127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.zip&dst=.bin HTTP/1.1" 422 -
+127.0.0.1 - - [05/Dec/2026 19:59:55] code 422, message Conversion failed
+127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.zip&dst=.bin HTTP/1.1" 422 -
+127.0.0.1 - - [05/Dec/2026 19:59:55] code 422, message Conversion failed
+127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.zip&dst=.bin HTTP/1.1" 422 -
+ok
+test_zip_roundtrip (test_v10.Integration.test_zip_roundtrip) ... 127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.bin&dst=.zip&name=%C3%BC.txt HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 19:59:55] "POST /convert?src=.zip&dst=.bin HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 28.590s
+
+OK

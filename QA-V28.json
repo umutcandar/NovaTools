@@ -1,0 +1,32 @@
+{
+  "version": 28,
+  "catalog_tools": 125,
+  "static_tools": 98,
+  "local_document_actions": 40,
+  "new_document_endpoints": 4,
+  "new_user_operations": 3,
+  "new_python_tests_passed": 6,
+  "v27_regression_passed": 8,
+  "v26_regression": [
+    "",
+    "OK",
+    "Consider using the pymupdf_layout package for a greatly improved page layout analysis."
+  ],
+  "javascript_tests_passed": 80,
+  "browser_scenarios_passed": 3,
+  "static_html_pages": 994,
+  "static_preflight": "passed",
+  "full_python_regression": "not rerun",
+  "docker": "copy list updated, not built/run",
+  "github_changed": false,
+  "live_deployed": false,
+  "source_files": 375,
+  "limitations": [
+    "Advanced UI English/Turkish only",
+    "Excel grid only A1:L20, eight existing cells on one worksheet per save, no formula-containing workbooks",
+    "PDF unique horizontal text span with alternative font, restricted scripts",
+    "Word unique body text run, no layout guarantee",
+    "No encrypted Office, full slide editor, public security or commercial licensing approval",
+    "No live HTTPS, Safari or Firefox tests"
+  ]
+}

@@ -1,0 +1,34 @@
+# PUBLIC TEMPLATE: use only after review. Configure environment variables in Render.
+services:
+  - type: web
+    runtime: static
+    name: novatools-public
+    buildCommand: bash render-public-build.sh
+    staticPublishPath: ./public
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
+      - key: NOVA_REVIEWED
+        sync: false
+      - key: NOVA_DOMAIN
+        sync: false
+      - key: NOVA_OPERATOR
+        sync: false
+      - key: NOVA_CONTACT
+        sync: false
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'"
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Permissions-Policy
+        value: "camera=(), microphone=(), geolocation=()"

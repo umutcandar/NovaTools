@@ -1,0 +1,5 @@
+const {test}=require('node:test'),a=require('node:assert/strict');const {wav,RATE,MAX_SECONDS}=require('../release/audio-wav.js');
+const fake=(channels,rate=RATE)=>({length:channels[0].length,numberOfChannels:channels.length,sampleRate:rate,getChannelData:i=>channels[i]});
+test('PCM mono exact data',()=>{const b=Buffer.from(wav(fake([[-1,0,1,.5]])));a.equal(b.toString('ascii',0,4),'RIFF');a.equal(b.toString('ascii',8,12),'WAVE');a.equal(b.readUInt32LE(4),b.length-8);a.equal(b.readUInt16LE(22),1);a.equal(b.readUInt32LE(24),44100);a.equal(b.readUInt32LE(40),8);a.deepEqual([44,46,48,50].map(i=>b.readInt16LE(i)),[-32768,0,32767,16384]);});
+test('Stereo interleaved samples and clipped values',()=>{const b=Buffer.from(wav(fake([[2,.25],[-2,-.25]])));a.equal(b.readUInt16LE(22),2);a.equal(b.readUInt32LE(28),176400);a.deepEqual([44,46,48,50].map(i=>b.readInt16LE(i)),[32767,-32768,8192,-8192]);});
+test('Invalid duration, samples, channels and rate rejected',()=>{for(const b of [fake([[]]),fake([[NaN]]),fake([[0],[0],[0]]),fake([[0]],48000),{...fake([[0]]),length:RATE*MAX_SECONDS+1}])a.throws(()=>wav(b));});

@@ -1,0 +1,6 @@
+127.0.0.1 - - [06/Dec/2026 06:45:19] POST /document-studio/order 200
+127.0.0.1 - - [06/Dec/2026 06:45:21] code 422, message Document operation failed: check format, options and limits
+127.0.0.1 - - [06/Dec/2026 06:45:21] POST /document-studio/order 422
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS Turkish mobile UI, real PDF download, invalid page and stale result
+PASS Office format selector and mobile layout

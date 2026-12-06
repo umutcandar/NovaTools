@@ -1,0 +1,8 @@
+127.0.0.1 - - [06/Dec/2026 09:40:59] POST /document-studio/xlsx-grid 200
+127.0.0.1 - - [06/Dec/2026 09:41:00] POST /document-studio/xlsx-grid-save 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS xlsx-grid-save
+127.0.0.1 - - [06/Dec/2026 09:41:06] POST /document-studio/replace-unicode 200
+PASS replace-unicode
+127.0.0.1 - - [06/Dec/2026 09:41:12] POST /document-studio/docx-replace 200
+PASS docx-replace

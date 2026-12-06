@@ -1,0 +1,12 @@
+97 browser tools; 10 localized landing pages; 28 tools held back; no server or ads; publish=False
+97 browser tools; 10 localized landing pages; 28 tools held back; no server or ads; publish=True
+PASS 97 guides and descriptions; 4 blocked incomplete configurations; production build
+PASS JPEG to PDF: page count, aspect ratio, image pixels
+PASS zip-create UTF-8, CRC and DEFLATE
+PASS zip-many UTF-8, CRC and DEFLATE
+PASS rejected: Duplicate
+PASS rejected: JPEG file required
+PASS rejected: Maximum 20
+PASS multi-token search and favorites filter (isolated storage)
+PASS save/remove favorite stores IDs only (isolated storage)
+SKIP intercepted HTTPS navigation: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at https://nova.example.org/index.html

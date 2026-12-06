@@ -21,3 +21,7 @@ References:
 - https://pymupdf.readthedocs.io/en/2.0/about.html
 - https://ffmpeg.org/doxygen/7.0/md_LICENSE.html
 - Existing release/THIRD-PARTY.txt and local Python package metadata.
+
+V21: libheif CLI and underlying HEVC/AV1 decoders are external installed components, not vendored. Verify the exact version, applicable distribution and patent/codec license obligations before any public server rollout. Browser WAV uses native Web Audio and original PCM serialization.
+
+V24: python-pptx 1.0.2 (installed metadata: MIT) is now a local conversion runtime dependency, not only a QA dependency. Retain applicable notices; verify transitive dependencies and distribution obligations before commercial deployment. New PDF/image features use the existing PyMuPDF/Pillow components; AGPL/commercial decision remains unresolved. No password-decryption dependency was included. No system-level sandbox test succeeded, and no public backend is approved.

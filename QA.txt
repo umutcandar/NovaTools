@@ -1,0 +1,1 @@
+V4: JavaScript syntax and local link checks passed. Chromium navigation blocked by administrator for localhost, file URLs and intercepted test URL; functional tests not completed. Changes: decimal KB targets, 50 MiB image input limit, prevent concurrent run clicks, HEIC conversion conditional on filename. No live deployment.

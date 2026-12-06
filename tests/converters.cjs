@@ -1,0 +1,3 @@
+const assert=require('node:assert/strict'),test=require('node:test'),convert=require('../converters.js'),z=require('node:zlib');
+for(const [k,s,w] of [['hexencode','ş','c59f'],['hexdecode','c59f','ş'],['jsonmin','{ "a": 1 }','{"a":1}'],['sha256','abc','ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'],['htmltext','<a>&','&lt;a&gt;&amp;']])test(k,async()=>assert.equal(await (await convert(k,s)).text(),w));
+test('gzip roundtrip',async()=>assert.equal(z.gunzipSync(Buffer.from(await (await convert('gzip','Türkçe')).arrayBuffer())).toString(),'Türkçe'));test('invalid hex',async()=>assert.rejects(convert('hexdecode','x')));test('invalid JSON',async()=>assert.rejects(convert('jsonmin','{')));

@@ -1,0 +1,46 @@
+test_compare (test_v26_edit.EditTests.test_compare) ... ok
+test_compare_different_sizes (test_v26_edit.EditTests.test_compare_different_sizes) ... ok
+test_form_roundtrip (test_v26_edit.EditTests.test_form_roundtrip) ... ok
+test_invalid (test_v26_edit.EditTests.test_invalid) ... ok
+test_office_audit_repack (test_v26_edit.EditTests.test_office_audit_repack) ... ok
+test_office_preview (test_v26_edit.EditTests.test_office_preview) ... ok
+test_office_preview_spreadsheet_and_slides (test_v26_edit.EditTests.test_office_preview_spreadsheet_and_slides) ... ok
+test_pdf_preview (test_v26_edit.EditTests.test_pdf_preview) ... ok
+test_redaction (test_v26_edit.EditTests.test_redaction) ... ok
+test_redaction_rotated (test_v26_edit.EditTests.test_redaction_rotated) ... ok
+test_replace (test_v26_edit.EditTests.test_replace) ... ok
+test_two_column (test_v26_edit.EditTests.test_two_column) ... ok
+test_container_command (test_v26_guard.WorkerGuardTests.test_container_command) ... ok
+test_safe_result (test_v26_guard.WorkerGuardTests.test_safe_result) ... ok
+test_symlink_hardlink_size (test_v26_guard.WorkerGuardTests.test_symlink_hardlink_size) ... ok
+test_chart_workbook_rejected (test_v27_next.NextTests.test_chart_workbook_rejected) ... ok
+test_pptx_run (test_v27_next.NextTests.test_pptx_run) ... ok
+test_recover_corrupt_member (test_v27_next.NextTests.test_recover_corrupt_member) ... ok
+test_recover_reject_unsafe (test_v27_next.NextTests.test_recover_reject_unsafe) ... ok
+test_redact_searchable (test_v27_next.NextTests.test_redact_searchable) ... ok
+test_shared_string_workbook (test_v27_next.NextTests.test_shared_string_workbook) ... ok
+test_xlsx_literal_and_number (test_v27_next.NextTests.test_xlsx_literal_and_number) ... ok
+test_xlsx_reject (test_v27_next.NextTests.test_xlsx_reject) ... ok
+test_docx_replace (test_v28_grid.GridTests.test_docx_replace) ... ok
+test_formula_reject (test_v28_grid.GridTests.test_formula_reject) ... ok
+test_grid_atomic_reject (test_v28_grid.GridTests.test_grid_atomic_reject) ... ok
+test_grid_read (test_v28_grid.GridTests.test_grid_read) ... ok
+test_grid_save (test_v28_grid.GridTests.test_grid_save) ... ok
+test_unicode_pdf (test_v28_grid.GridTests.test_unicode_pdf) ... ok
+test_insert (test_v29_visual.VisualTests.test_insert) ... ok
+test_pdf_spans (test_v29_visual.VisualTests.test_pdf_spans) ... ok
+test_reject_insert (test_v29_visual.VisualTests.test_reject_insert) ... ok
+test_slide_invalid (test_v29_visual.VisualTests.test_slide_invalid) ... ok
+test_slides (test_v29_visual.VisualTests.test_slides) ... ok
+test_blank_and_arithmetic (test_v30_formula.FormulaTests.test_blank_and_arithmetic) ... ok
+test_grid (test_v30_formula.FormulaTests.test_grid) ... ok
+test_recalculate (test_v30_formula.FormulaTests.test_recalculate) ... ok
+test_reject (test_v30_formula.FormulaTests.test_reject) ... ok
+test_slide_preview (test_v30_formula.FormulaTests.test_slide_preview) ... ok
+test_structured (test_v30_formula.FormulaTests.test_structured) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 8.040s
+
+OK
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.

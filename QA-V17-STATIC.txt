@@ -1,0 +1,15 @@
+97 browser tools; 10 localized landing pages; 28 tools held back; no server or ads; publish=False
+PASS 109 static HTML link and noindex checks
+97 browser tools; 10 localized landing pages; 28 tools held back; no server or ads; publish=False
+PASS canonical and sitemap preview
+PASS landing en
+PASS landing tr
+PASS landing de
+PASS landing fr
+PASS landing es
+PASS landing pt
+PASS landing it
+PASS landing ar
+PASS landing ru
+PASS landing hi
+PASS 97 tool page initialization and mobile width checks

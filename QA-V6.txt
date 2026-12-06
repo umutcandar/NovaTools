@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: hexencode
+ok 1 - hexencode
+  ---
+  duration_ms: 2.671615
+  type: 'test'
+  ...
+# Subtest: hexdecode
+ok 2 - hexdecode
+  ---
+  duration_ms: 0.359911
+  type: 'test'
+  ...
+# Subtest: jsonmin
+ok 3 - jsonmin
+  ---
+  duration_ms: 0.45215
+  type: 'test'
+  ...
+# Subtest: sha256
+ok 4 - sha256
+  ---
+  duration_ms: 8.061806
+  type: 'test'
+  ...
+# Subtest: htmltext
+ok 5 - htmltext
+  ---
+  duration_ms: 1.560906
+  type: 'test'
+  ...
+# Subtest: gzip roundtrip
+ok 6 - gzip roundtrip
+  ---
+  duration_ms: 34.019498
+  type: 'test'
+  ...
+# Subtest: invalid hex
+ok 7 - invalid hex
+  ---
+  duration_ms: 0.4855
+  type: 'test'
+  ...
+# Subtest: invalid JSON
+ok 8 - invalid JSON
+  ---
+  duration_ms: 0.228794
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 113.60603

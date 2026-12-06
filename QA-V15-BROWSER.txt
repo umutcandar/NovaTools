@@ -1,0 +1,8 @@
+95 browser tools; 10 localized landing pages; 30 tools held back; no server or ads; publish=False
+PASS list, no false CRC claim
+PASS real ZIP extraction 0
+PASS real ZIP extraction 8
+PASS single-file extraction
+PASS reject Exactly one
+PASS reject Unsafe
+PASS reject ZIP size

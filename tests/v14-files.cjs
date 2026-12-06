@@ -1,0 +1,4 @@
+const test=require('node:test');const assert=require('node:assert/strict');const {safeName,crc32,zip}=require('../release/local-files.js');
+test('portable archive names',()=>{for(const name of ['../x','CON.txt','foo.','foo ','a\\b','NUL','a:b','LPT1'])assert.throws(()=>safeName(name));assert.equal(safeName('Türkçe.txt'),'Türkçe.txt')});
+test('standard CRC32 reference vector',()=>assert.equal(crc32(new TextEncoder().encode('123456789')),0xcbf43926));
+test('zip bounded input and duplicate names',async()=>{await assert.rejects(zip([]));await assert.rejects(zip(Array.from({length:21},(_,i)=>new File(['x'],`${i}.txt`))));await assert.rejects(zip([new File(['a'],'same.txt'),new File(['b'],'SAME.txt')]));const out=new Uint8Array(await (await zip([new File(['x'],'one.txt')])).arrayBuffer());assert.equal(new DataView(out.buffer).getUint32(0,true),0x04034b50);assert.equal(new DataView(out.buffer).getUint32(out.length-22,true),0x06054b50)});

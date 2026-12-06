@@ -1,0 +1,196 @@
+{
+  "calculators": [
+    {
+      "id": "percent-change",
+      "input": [
+        100,
+        120
+      ],
+      "expected": 20
+    },
+    {
+      "id": "discount",
+      "input": [
+        200,
+        15
+      ],
+      "expected": 170
+    },
+    {
+      "id": "vat",
+      "input": [
+        100,
+        20
+      ],
+      "expected": 120
+    },
+    {
+      "id": "unit-price",
+      "input": [
+        60,
+        3
+      ],
+      "expected": 20
+    },
+    {
+      "id": "average",
+      "input": [
+        2,
+        4,
+        9
+      ],
+      "expected": 5
+    },
+    {
+      "id": "median",
+      "input": [
+        9,
+        2,
+        5
+      ],
+      "expected": 5
+    },
+    {
+      "id": "ratio",
+      "input": [
+        2,
+        3,
+        10
+      ],
+      "expected": 15
+    },
+    {
+      "id": "speed",
+      "input": [
+        120,
+        2
+      ],
+      "expected": 60
+    },
+    {
+      "id": "density",
+      "input": [
+        50,
+        25
+      ],
+      "expected": 2
+    },
+    {
+      "id": "mass-volume",
+      "input": [
+        2,
+        5
+      ],
+      "expected": 10
+    },
+    {
+      "id": "celsius-fahrenheit",
+      "input": [
+        100
+      ],
+      "expected": 212
+    },
+    {
+      "id": "fahrenheit-celsius",
+      "input": [
+        32
+      ],
+      "expected": 0
+    },
+    {
+      "id": "liters-gallons",
+      "input": [
+        3.785411784
+      ],
+      "expected": 1
+    },
+    {
+      "id": "cm-inches",
+      "input": [
+        2.54
+      ],
+      "expected": 1
+    },
+    {
+      "id": "km-miles",
+      "input": [
+        1.609344
+      ],
+      "expected": 1
+    },
+    {
+      "id": "energy-kwh",
+      "input": [
+        2000,
+        3
+      ],
+      "expected": 6
+    }
+  ],
+  "texts": [
+    {
+      "id": "title-case",
+      "input": "istanbul izmir",
+      "expected": "İstanbul İzmir"
+    },
+    {
+      "id": "sentence-count",
+      "input": "Merhaba. Nasılsın?",
+      "expected": "2"
+    },
+    {
+      "id": "normalize-space",
+      "input": " a \n b ",
+      "expected": "a b"
+    },
+    {
+      "id": "word-frequency",
+      "input": "test TEST veri",
+      "expected": "{\"test\":2,\"veri\":1}"
+    },
+    {
+      "id": "extract-emails",
+      "input": "x a@b.com a@b.com",
+      "expected": "a@b.com"
+    },
+    {
+      "id": "extract-urls",
+      "input": "go https://example.com.",
+      "expected": "https://example.com"
+    },
+    {
+      "id": "markdown-escape",
+      "input": "**a**",
+      "expected": "\\*\\*a\\*\\*"
+    },
+    {
+      "id": "html-unescape",
+      "input": "&lt;a&gt; &#304;",
+      "expected": "<a> İ"
+    },
+    {
+      "id": "uuid-generator",
+      "input": "",
+      "expected": null
+    },
+    {
+      "id": "regex-escape",
+      "input": "a+b",
+      "expected": "a\\+b"
+    }
+  ],
+  "images": [
+    "image-grayscale",
+    "image-invert",
+    "image-sepia",
+    "image-flip-h",
+    "image-flip-v",
+    "image-rotate-90",
+    "image-rotate-180",
+    "image-square-crop",
+    "image-thumbnail",
+    "image-dimensions",
+    "image-brightness",
+    "image-contrast"
+  ]
+}

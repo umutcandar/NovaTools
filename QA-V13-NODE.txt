@@ -1,0 +1,388 @@
+TAP version 13
+# Subtest: hexencode
+ok 1 - hexencode
+  ---
+  duration_ms: 3.226345
+  type: 'test'
+  ...
+# Subtest: hexdecode
+ok 2 - hexdecode
+  ---
+  duration_ms: 0.688153
+  type: 'test'
+  ...
+# Subtest: jsonmin
+ok 3 - jsonmin
+  ---
+  duration_ms: 0.3477
+  type: 'test'
+  ...
+# Subtest: sha256
+ok 4 - sha256
+  ---
+  duration_ms: 18.857424
+  type: 'test'
+  ...
+# Subtest: htmltext
+ok 5 - htmltext
+  ---
+  duration_ms: 6.910229
+  type: 'test'
+  ...
+# Subtest: gzip roundtrip
+ok 6 - gzip roundtrip
+  ---
+  duration_ms: 34.277851
+  type: 'test'
+  ...
+# Subtest: invalid hex
+ok 7 - invalid hex
+  ---
+  duration_ms: 0.406245
+  type: 'test'
+  ...
+# Subtest: invalid JSON
+ok 8 - invalid JSON
+  ---
+  duration_ms: 0.178887
+  type: 'test'
+  ...
+# Subtest: line-count
+ok 9 - line-count
+  ---
+  duration_ms: 1.682713
+  type: 'test'
+  ...
+# Subtest: remove-duplicates
+ok 10 - remove-duplicates
+  ---
+  duration_ms: 0.263416
+  type: 'test'
+  ...
+# Subtest: sort-lines
+ok 11 - sort-lines
+  ---
+  duration_ms: 0.167932
+  type: 'test'
+  ...
+# Subtest: remove-empty-lines
+ok 12 - remove-empty-lines
+  ---
+  duration_ms: 0.275504
+  type: 'test'
+  ...
+# Subtest: trim-lines
+ok 13 - trim-lines
+  ---
+  duration_ms: 0.262805
+  type: 'test'
+  ...
+# Subtest: reverse-text
+ok 14 - reverse-text
+  ---
+  duration_ms: 31.442974
+  type: 'test'
+  ...
+# Subtest: character-count
+ok 15 - character-count
+  ---
+  duration_ms: 0.365004
+  type: 'test'
+  ...
+# Subtest: slug-generator
+ok 16 - slug-generator
+  ---
+  duration_ms: 0.895548
+  type: 'test'
+  ...
+# Subtest: text-to-binary
+ok 17 - text-to-binary
+  ---
+  duration_ms: 0.563256
+  type: 'test'
+  ...
+# Subtest: binary-to-text
+ok 18 - binary-to-text
+  ---
+  duration_ms: 0.69193
+  type: 'test'
+  ...
+# Subtest: json-validate
+ok 19 - json-validate
+  ---
+  duration_ms: 0.232515
+  type: 'test'
+  ...
+# Subtest: unicode-normalize
+ok 20 - unicode-normalize
+  ---
+  duration_ms: 0.146982
+  type: 'test'
+  ...
+# Subtest: text-to-codepoints
+ok 21 - text-to-codepoints
+  ---
+  duration_ms: 0.126183
+  type: 'test'
+  ...
+# Subtest: codepoints-to-text
+ok 22 - codepoints-to-text
+  ---
+  duration_ms: 0.281551
+  type: 'test'
+  ...
+# Subtest: UTF-8 Turkish roundtrip
+ok 23 - UTF-8 Turkish roundtrip
+  ---
+  duration_ms: 0.215309
+  type: 'test'
+  ...
+# Subtest: invalid binary
+ok 24 - invalid binary
+  ---
+  duration_ms: 0.342003
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8
+ok 25 - invalid UTF-8
+  ---
+  duration_ms: 0.143723
+  type: 'test'
+  ...
+# Subtest: invalid JSON
+ok 26 - invalid JSON
+  ---
+  duration_ms: 0.120627
+  type: 'test'
+  ...
+# Subtest: invalid Unicode
+ok 27 - invalid Unicode
+  ---
+  duration_ms: 0.119406
+  type: 'test'
+  ...
+# Subtest: percent-change
+ok 28 - percent-change
+  ---
+  duration_ms: 1.112439
+  type: 'test'
+  ...
+# Subtest: discount
+ok 29 - discount
+  ---
+  duration_ms: 0.260529
+  type: 'test'
+  ...
+# Subtest: vat
+ok 30 - vat
+  ---
+  duration_ms: 0.100352
+  type: 'test'
+  ...
+# Subtest: unit-price
+ok 31 - unit-price
+  ---
+  duration_ms: 0.111607
+  type: 'test'
+  ...
+# Subtest: average
+ok 32 - average
+  ---
+  duration_ms: 0.180129
+  type: 'test'
+  ...
+# Subtest: median
+ok 33 - median
+  ---
+  duration_ms: 0.098042
+  type: 'test'
+  ...
+# Subtest: ratio
+ok 34 - ratio
+  ---
+  duration_ms: 0.167725
+  type: 'test'
+  ...
+# Subtest: speed
+ok 35 - speed
+  ---
+  duration_ms: 0.112196
+  type: 'test'
+  ...
+# Subtest: density
+ok 36 - density
+  ---
+  duration_ms: 0.281311
+  type: 'test'
+  ...
+# Subtest: mass-volume
+ok 37 - mass-volume
+  ---
+  duration_ms: 0.393002
+  type: 'test'
+  ...
+# Subtest: celsius-fahrenheit
+ok 38 - celsius-fahrenheit
+  ---
+  duration_ms: 0.122901
+  type: 'test'
+  ...
+# Subtest: fahrenheit-celsius
+ok 39 - fahrenheit-celsius
+  ---
+  duration_ms: 0.05965
+  type: 'test'
+  ...
+# Subtest: liters-gallons
+ok 40 - liters-gallons
+  ---
+  duration_ms: 0.10135
+  type: 'test'
+  ...
+# Subtest: cm-inches
+ok 41 - cm-inches
+  ---
+  duration_ms: 0.048556
+  type: 'test'
+  ...
+# Subtest: km-miles
+ok 42 - km-miles
+  ---
+  duration_ms: 0.040647
+  type: 'test'
+  ...
+# Subtest: energy-kwh
+ok 43 - energy-kwh
+  ---
+  duration_ms: 0.043065
+  type: 'test'
+  ...
+# Subtest: title-case
+ok 44 - title-case
+  ---
+  duration_ms: 0.662115
+  type: 'test'
+  ...
+# Subtest: sentence-count
+ok 45 - sentence-count
+  ---
+  duration_ms: 11.051472
+  type: 'test'
+  ...
+# Subtest: normalize-space
+ok 46 - normalize-space
+  ---
+  duration_ms: 1.048613
+  type: 'test'
+  ...
+# Subtest: word-frequency
+ok 47 - word-frequency
+  ---
+  duration_ms: 0.484374
+  type: 'test'
+  ...
+# Subtest: extract-emails
+ok 48 - extract-emails
+  ---
+  duration_ms: 0.580651
+  type: 'test'
+  ...
+# Subtest: extract-urls
+ok 49 - extract-urls
+  ---
+  duration_ms: 0.271391
+  type: 'test'
+  ...
+# Subtest: markdown-escape
+ok 50 - markdown-escape
+  ---
+  duration_ms: 0.11891
+  type: 'test'
+  ...
+# Subtest: html-unescape
+ok 51 - html-unescape
+  ---
+  duration_ms: 0.366674
+  type: 'test'
+  ...
+# Subtest: uuid-generator
+ok 52 - uuid-generator
+  ---
+  duration_ms: 3.47294
+  type: 'test'
+  ...
+# Subtest: regex-escape
+ok 53 - regex-escape
+  ---
+  duration_ms: 0.103937
+  type: 'test'
+  ...
+# Subtest: reject density
+ok 54 - reject density
+  ---
+  duration_ms: 0.169499
+  type: 'test'
+  ...
+# Subtest: reject discount
+ok 55 - reject discount
+  ---
+  duration_ms: 0.043669
+  type: 'test'
+  ...
+# Subtest: reject percent-change
+ok 56 - reject percent-change
+  ---
+  duration_ms: 0.092249
+  type: 'test'
+  ...
+# Subtest: reject ratio
+ok 57 - reject ratio
+  ---
+  duration_ms: 0.089774
+  type: 'test'
+  ...
+# Subtest: reject unit-price
+ok 58 - reject unit-price
+  ---
+  duration_ms: 0.042478
+  type: 'test'
+  ...
+# Subtest: reject energy-kwh
+ok 59 - reject energy-kwh
+  ---
+  duration_ms: 0.035839
+  type: 'test'
+  ...
+# Subtest: reject median
+ok 60 - reject median
+  ---
+  duration_ms: 0.033181
+  type: 'test'
+  ...
+# Subtest: reject speed
+ok 61 - reject speed
+  ---
+  duration_ms: 0.077372
+  type: 'test'
+  ...
+# Subtest: regex round trip
+ok 62 - regex round trip
+  ---
+  duration_ms: 0.106194
+  type: 'test'
+  ...
+# Subtest: HTML decoding never evaluates markup
+ok 63 - HTML decoding never evaluates markup
+  ---
+  duration_ms: 0.053597
+  type: 'test'
+  ...
+1..63
+# tests 63
+# suites 0
+# pass 63
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 131.989189

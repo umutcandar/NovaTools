@@ -1,0 +1,11 @@
+-r requirements.txt
+python-pptx
+reportlab
+pypdf>=5,<7
+playwright>=1.50,<2
+
+# Independent QR decode regression
+opencv-python-headless
+
+# Synthetic shared-string workbook fixtures
+xlsxwriter>=3,<4

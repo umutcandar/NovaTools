@@ -1,0 +1,13 @@
+test_chart_workbook_rejected (test_v27_next.NextTests.test_chart_workbook_rejected) ... ok
+test_pptx_run (test_v27_next.NextTests.test_pptx_run) ... ok
+test_recover_corrupt_member (test_v27_next.NextTests.test_recover_corrupt_member) ... ok
+test_recover_reject_unsafe (test_v27_next.NextTests.test_recover_reject_unsafe) ... ok
+test_redact_searchable (test_v27_next.NextTests.test_redact_searchable) ... ok
+test_shared_string_workbook (test_v27_next.NextTests.test_shared_string_workbook) ... ok
+test_xlsx_literal_and_number (test_v27_next.NextTests.test_xlsx_literal_and_number) ... ok
+test_xlsx_reject (test_v27_next.NextTests.test_xlsx_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.504s
+
+OK

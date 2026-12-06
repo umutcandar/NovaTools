@@ -1,0 +1,11 @@
+test_combine (test_v25_finish.FinishTests.test_combine) ... ok
+test_crop (test_v25_finish.FinishTests.test_crop) ... ok
+test_editable_pptx (test_v25_finish.FinishTests.test_editable_pptx) ... ok
+test_invalid (test_v25_finish.FinishTests.test_invalid) ... ok
+test_split (test_v25_finish.FinishTests.test_split) ... ok
+test_visual_word (test_v25_finish.FinishTests.test_visual_word) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.483s
+
+OK

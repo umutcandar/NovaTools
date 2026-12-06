@@ -1,0 +1,15 @@
+test_auto_limits (test_v32_word.Word32.test_auto_limits) ... ok
+test_auto_mixed (test_v32_word.Word32.test_auto_mixed) ... ok
+test_merged_table (test_v32_word.Word32.test_merged_table) ... ok
+test_pdf_batch (test_v32_word.Word32.test_pdf_batch) ... ok
+test_pdfa_candidate (test_v32_word.Word32.test_pdfa_candidate) ... ok
+test_reject_batches (test_v32_word.Word32.test_reject_batches) ... ok
+test_report (test_v32_word.Word32.test_report) ... ok
+test_selected (test_v32_word.Word32.test_selected) ... ok
+test_word_batch (test_v32_word.Word32.test_word_batch) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 8.724s
+
+OK
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.

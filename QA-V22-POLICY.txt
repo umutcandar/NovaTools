@@ -1,0 +1,4 @@
+98 tools; 10 localized landing pages; 27 tools held back; local server mode=False; ads disabled; publish=False
+PASS 224 localized guide checks
+PASS 30 policy locale/mobile checks and scoped preference reset
+PASS 3 viewport search/layout checks

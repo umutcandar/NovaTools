@@ -1,0 +1,42 @@
+PASS percent-change
+PASS discount
+PASS vat
+PASS unit-price
+PASS average
+PASS median
+PASS ratio
+PASS speed
+PASS density
+PASS mass-volume
+PASS celsius-fahrenheit
+PASS fahrenheit-celsius
+PASS liters-gallons
+PASS cm-inches
+PASS km-miles
+PASS energy-kwh
+PASS title-case
+PASS sentence-count
+PASS normalize-space
+PASS word-frequency
+PASS extract-emails
+PASS extract-urls
+PASS markdown-escape
+PASS html-unescape
+PASS uuid-generator
+PASS regex-escape
+PASS image-grayscale
+PASS image-invert
+PASS image-sepia
+/mnt/data/novatools-v12/tests/v12_browser.py:43: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  if expect is not None:assert out.size==expect.size and list(out.getdata())==list(expect.getdata()),id
+PASS image-flip-h
+PASS image-flip-v
+PASS image-rotate-90
+PASS image-rotate-180
+PASS image-square-crop
+PASS image-thumbnail
+PASS image-dimensions
+PASS image-brightness
+PASS image-contrast
+PASS invalid denominator and theme toggle
+38/38 new tool DOM/output tests passed; plus invalid-input and theme checks

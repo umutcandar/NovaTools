@@ -1,0 +1,55 @@
+name: QA
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          for f in *.js release/*.js; do node --check "$f"; done
+          node --test tests/*.cjs
+  server-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice ffmpeg libheif-examples poppler-utils tesseract-ocr tesseract-ocr-tur tesseract-ocr-eng fonts-dejavu-core fonts-noto-core fonts-liberation fonts-crosextra-carlito fonts-crosextra-caladea tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-spa tesseract-ocr-por tesseract-ocr-ita tesseract-ocr-ara tesseract-ocr-rus tesseract-ocr-hin
+      - run: pip install -r requirements-test.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/v12_browser.py
+      - run: python tests/catalog_audit.py
+      - run: python tests/browser_smoke.py
+      - run: python tests/release_check.py
+      - run: python tests/v14_release.py
+      - run: python tests/v15_browser.py
+      - run: python tests/v16_browser.py
+      - run: python tests/v17_batch_browser.py
+      - run: python tests/v18_locale.py
+      - run: python tests/v19_locale_policy.py
+      - run: python tests/v20_browser.py
+      - run: python tests/v21_audio_browser.py
+      - run: python tests/v22_priority_browser.py
+      - run: python tests/v23_studio_browser.py
+      - run: python tests/v24_pro_browser.py
+      - run: python tests/v25_finish_browser.py
+      - run: python tests/v26_edit_browser.py
+      - run: python tests/v27_next_browser.py
+      - run: python tests/v28_grid_browser.py
+      - run: python tests/v29_visual_browser.py
+      - run: python tests/v30_formula_browser.py
+      - run: python tests/v31_word_browser.py
+      - run: python tests/v32_word_browser.py
+      - run: python tests/legacy_static_outputs.py
+      - run: python tests/v11_browser_outputs.py
+      - run: python release/build.py --out "$RUNNER_TEMP/novatools-static"
+      - run: python release/preflight.py "$RUNNER_TEMP/novatools-static"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: novatools-static-preview
+          path: ${{ runner.temp }}/novatools-static

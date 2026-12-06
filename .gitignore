@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.zip
+node_modules/
+.venv/
+public/
+QA-LIVE-*.json

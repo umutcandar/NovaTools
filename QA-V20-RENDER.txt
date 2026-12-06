@@ -1,0 +1,28 @@
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+{
+  "ok": true,
+  "mode": "preview",
+  "html_pages": 984,
+  "indexable_pages": 0,
+  "files": 1005,
+  "total_bytes": 3805877,
+  "errors": [],
+  "limitations": [
+    "Offline artifact audit only",
+    "No live HTTP(S), accessibility, security penetration or advertising approval verified"
+  ]
+}
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=True
+{
+  "ok": true,
+  "mode": "public build",
+  "html_pages": 984,
+  "indexable_pages": 101,
+  "files": 1006,
+  "total_bytes": 3877944,
+  "errors": [],
+  "limitations": [
+    "Offline artifact audit only",
+    "No live HTTP(S), accessibility, security penetration or advertising approval verified"
+  ]
+}

@@ -1,0 +1,4 @@
+const test=require('node:test'),assert=require('node:assert/strict'),{wifi,lines,pdf}=require('../release/v16-local.js');
+test('Wi-Fi escaping and UTF-8 bounds',()=>{assert.equal(wifi('Test;Net','p:a','WPA',true),'WIFI:T:WPA;S:Test\\;Net;P:p\\:a;H:true;;');assert.equal(wifi('Free','','nopass'),'WIFI:T:nopass;S:Free;;');assert.throws(()=>wifi('ü'.repeat(17),'x','WPA'));assert.throws(()=>wifi('x','','WPA'))});
+test('Text wrapping preserves Unicode and blank lines',()=>{assert.deepEqual(lines('ölçüm\r\n\n😀x',s=>Array.from(s).length,3),['ölç','üm','','😀x']);assert.throws(()=>lines(' ',s=>s.length,3));assert.throws(()=>lines('x'.repeat(25001),s=>s.length,3))});
+test('PDF page and input guard',()=>{assert.throws(()=>pdf([]));assert.throws(()=>pdf(Array(21).fill({})));assert.throws(()=>pdf([{jpeg:Uint8Array.of(1,2),w:3,h:3}]))});

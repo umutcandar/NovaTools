@@ -1,0 +1,104 @@
+# English|tr|de|fr|es|pt|it|ar|ru|hi
+Language|Dil|Sprache|Langue|Idioma|Idioma|Lingua|اللغة|Язык|भाषा
+Run|İşle|Ausführen|Exécuter|Ejecutar|Executar|Esegui|تشغيل|Выполнить|चलाएँ
+Process|İşle|Verarbeiten|Traiter|Procesar|Processar|Elabora|معالجة|Обработать|प्रोसेस करें
+Convert|Dönüştür|Konvertieren|Convertir|Convertir|Converter|Converti|تحويل|Преобразовать|बदलें
+Calculate|Hesapla|Berechnen|Calculer|Calcular|Calcular|Calcola|احسب|Рассчитать|गणना करें
+Create|Oluştur|Erstellen|Créer|Crear|Criar|Crea|إنشاء|Создать|बनाएँ
+Download|İndir|Herunterladen|Télécharger|Descargar|Baixar|Scarica|تنزيل|Скачать|डाउनलोड करें
+Download text|Metni indir|Text herunterladen|Télécharger le texte|Descargar texto|Baixar texto|Scarica testo|تنزيل النص|Скачать текст|टेक्स्ट डाउनलोड करें
+Download PNG|PNG indir|PNG herunterladen|Télécharger PNG|Descargar PNG|Baixar PNG|Scarica PNG|تنزيل PNG|Скачать PNG|PNG डाउनलोड करें
+Download ZIP|ZIP indir|ZIP herunterladen|Télécharger ZIP|Descargar ZIP|Baixar ZIP|Scarica ZIP|تنزيل ZIP|Скачать ZIP|ZIP डाउनलोड करें
+Download PDF|PDF indir|PDF herunterladen|Télécharger PDF|Descargar PDF|Baixar PDF|Scarica PDF|تنزيل PDF|Скачать PDF|PDF डाउनलोड करें
+Copy|Kopyala|Kopieren|Copier|Copiar|Copiar|Copia|نسخ|Копировать|कॉपी करें
+Cancel|İptal|Abbrechen|Annuler|Cancelar|Cancelar|Annulla|إلغاء|Отмена|रद्द करें
+Input|Girdi|Eingabe|Entrée|Entrada|Entrada|Input|الإدخال|Ввод|इनपुट
+Output|Çıktı|Ausgabe|Résultat|Salida|Saída|Risultato|الناتج|Результат|आउटपुट
+Text|Metin|Text|Texte|Texto|Texto|Testo|النص|Текст|टेक्स्ट
+Input text|Girdi metni|Eingabetext|Texte d’entrée|Texto de entrada|Texto de entrada|Testo di input|نص الإدخال|Входной текст|इनपुट टेक्स्ट
+Ready|Hazır|Fertig|Prêt|Listo|Pronto|Pronto|جاهز|Готово|तैयार
+Processing|İşleniyor|Wird verarbeitet|Traitement en cours|Procesando|Processando|Elaborazione|جارٍ المعالجة|Обработка|प्रोसेस हो रहा है
+Browser tool|Tarayıcı aracı|Browser-Tool|Outil dans le navigateur|Herramienta del navegador|Ferramenta no navegador|Strumento nel browser|أداة في المتصفح|Инструмент в браузере|ब्राउज़र टूल
+Choose image|Görsel seç|Bild auswählen|Choisir une image|Elegir imagen|Escolher imagem|Scegli immagine|اختر صورة|Выбрать изображение|चित्र चुनें
+Choose or drop an image|Görsel seç veya bırak|Bild auswählen oder ablegen|Choisir ou déposer une image|Elegir o arrastrar imagen|Escolher ou soltar imagem|Scegli o trascina immagine|اختر صورة أو اسحبها|Выберите или перетащите изображение|चित्र चुनें या छोड़ें
+Choose or drop files|Dosya seç veya bırak|Dateien auswählen oder ablegen|Choisir ou déposer des fichiers|Elegir o arrastrar archivos|Escolher ou soltar arquivos|Scegli o trascina file|اختر ملفات أو اسحبها|Выберите или перетащите файлы|फ़ाइलें चुनें या छोड़ें
+Choose or drop a ZIP|ZIP seç veya bırak|ZIP auswählen oder ablegen|Choisir ou déposer un ZIP|Elegir o arrastrar ZIP|Escolher ou soltar ZIP|Scegli o trascina ZIP|اختر ملف ZIP أو اسحبه|Выберите или перетащите ZIP|ZIP चुनें या छोड़ें
+Choose or drop JPEGs (1–20)|JPEG seç veya bırak (1–20)|JPEG wählen oder ablegen (1–20)|Choisir ou déposer des JPEG (1–20)|Elegir o soltar JPEG (1–20)|Escolher ou soltar JPEG (1–20)|Scegli o trascina JPEG (1–20)|اختر أو أسقط صور JPEG ‏(1–20)|Выберите или перетащите JPEG (1–20)|JPEG चुनें या छोड़ें (1–20)
+Output preview|Çıktı önizleme|Ausgabevorschau|Aperçu du résultat|Vista previa|Prévia do resultado|Anteprima risultato|معاينة الناتج|Предпросмотр результата|आउटपुट पूर्वावलोकन
+How to use|Nasıl kullanılır?|Anleitung|Mode d’emploi|Cómo usar|Como usar|Come usare|طريقة الاستخدام|Как пользоваться|इस्तेमाल कैसे करें
+Instructions|Talimatlar|Anleitung|Instructions|Instrucciones|Instruções|Istruzioni|التعليمات|Инструкции|निर्देश
+Related tools|Benzer araçlar|Verwandte Tools|Outils associés|Herramientas relacionadas|Ferramentas relacionadas|Strumenti correlati|أدوات ذات صلة|Похожие инструменты|संबंधित टूल
+Save tool|Aracı kaydet|Tool speichern|Enregistrer l’outil|Guardar herramienta|Salvar ferramenta|Salva strumento|حفظ الأداة|Сохранить инструмент|टूल सहेजें
+Saved|Kaydedildi|Gespeichert|Enregistré|Guardado|Salvo|Salvato|تم الحفظ|Сохранено|सहेजा गया
+Dark|Koyu|Dunkel|Sombre|Oscuro|Escuro|Scuro|داكن|Тёмная|गहरा
+Light|Açık|Hell|Clair|Claro|Claro|Chiaro|فاتح|Светлая|हल्का
+First|Birinci|Erster|Premier|Primero|Primeiro|Primo|الأول|Первый|पहला
+Second|İkinci|Zweiter|Deuxième|Segundo|Segundo|Secondo|الثاني|Второй|दूसरा
+Third|Üçüncü|Dritter|Troisième|Tercero|Terceiro|Terzo|الثالث|Третий|तीसरा
+Original value|İlk değer|Ausgangswert|Valeur initiale|Valor original|Valor original|Valore iniziale|القيمة الأصلية|Исходное значение|मूल मान
+New value|Yeni değer|Neuer Wert|Nouvelle valeur|Valor nuevo|Novo valor|Nuovo valore|القيمة الجديدة|Новое значение|नया मान
+Mass (g)|Kütle (g)|Masse (g)|Masse (g)|Masa (g)|Massa (g)|Massa (g)|الكتلة (g)|Масса (г)|द्रव्यमान (g)
+Volume (mL)|Hacim (mL)|Volumen (mL)|Volume (mL)|Volumen (mL)|Volume (mL)|Volume (mL)|الحجم (mL)|Объём (мл)|आयतन (mL)
+Volume (L)|Hacim (L)|Volumen (L)|Volume (L)|Volumen (L)|Volume (L)|Volume (L)|الحجم (L)|Объём (л)|आयतन (L)
+Density (g/mL)|Yoğunluk (g/mL)|Dichte (g/mL)|Densité (g/mL)|Densidad (g/mL)|Densidade (g/mL)|Densità (g/mL)|الكثافة (g/mL)|Плотность (г/мл)|घनत्व (g/mL)
+Power (W)|Güç (W)|Leistung (W)|Puissance (W)|Potencia (W)|Potência (W)|Potenza (W)|القدرة (W)|Мощность (Вт)|शक्ति (W)
+Voltage (V)|Gerilim (V)|Spannung (V)|Tension (V)|Voltaje (V)|Tensão (V)|Tensione (V)|الجهد (V)|Напряжение (В)|वोल्टेज (V)
+Resistance (Ω)|Direnç (Ω)|Widerstand (Ω)|Résistance (Ω)|Resistencia (Ω)|Resistência (Ω)|Resistenza (Ω)|المقاومة (Ω)|Сопротивление (Ω)|प्रतिरोध (Ω)
+Duration (h)|Süre (sa)|Dauer (h)|Durée (h)|Duración (h)|Duração (h)|Durata (h)|المدة (ساعة)|Время (ч)|अवधि (घंटे)
+Distance (km)|Mesafe (km)|Strecke (km)|Distance (km)|Distancia (km)|Distância (km)|Distanza (km)|المسافة (km)|Расстояние (км)|दूरी (km)
+Amount (%)|Miktar (%)|Menge (%)|Quantité (%)|Cantidad (%)|Quantidade (%)|Quantità (%)|الكمية (%)|Количество (%)|मात्रा (%)
+Price|Fiyat|Preis|Prix|Precio|Preço|Prezzo|السعر|Цена|मूल्य
+Net price|Net fiyat|Nettopreis|Prix net|Precio neto|Preço líquido|Prezzo netto|السعر الصافي|Цена без налога|शुद्ध मूल्य
+Total price|Toplam fiyat|Gesamtpreis|Prix total|Precio total|Preço total|Prezzo totale|السعر الإجمالي|Общая цена|कुल मूल्य
+Quantity|Miktar|Menge|Quantité|Cantidad|Quantidade|Quantità|الكمية|Количество|मात्रा
+Discount (%)|İndirim (%)|Rabatt (%)|Remise (%)|Descuento (%)|Desconto (%)|Sconto (%)|الخصم (%)|Скидка (%)|छूट (%)
+Tax (%)|Vergi (%)|Steuer (%)|Taxe (%)|Impuesto (%)|Imposto (%)|Imposta (%)|الضريبة (%)|Налог (%)|कर (%)
+Liters|Litre|Liter|Litres|Litros|Litros|Litri|لترات|Литры|लीटर
+Centimeters|Santimetre|Zentimeter|Centimètres|Centímetros|Centímetros|Centimetri|سنتيمترات|Сантиметры|सेंटीमीटर
+Kilometers|Kilometre|Kilometer|Kilomètres|Kilómetros|Quilômetros|Chilometri|كيلومترات|Километры|किलोमीटर
+Celsius (°C)|Santigrat (°C)|Celsius (°C)|Celsius (°C)|Celsius (°C)|Celsius (°C)|Celsius (°C)|سيلسيوس (°C)|Цельсий (°C)|सेल्सियस (°C)
+Fahrenheit (°F)|Fahrenheit (°F)|Fahrenheit (°F)|Fahrenheit (°F)|Fahrenheit (°F)|Fahrenheit (°F)|Fahrenheit (°F)|فهرنهايت (°F)|Фаренгейт (°F)|फ़ारेनहाइट (°F)
+Width (px)|Genişlik (px)|Breite (px)|Largeur (px)|Ancho (px)|Largura (px)|Larghezza (px)|العرض (px)|Ширина (px)|चौड़ाई (px)
+Height (px)|Yükseklik (px)|Höhe (px)|Hauteur (px)|Alto (px)|Altura (px)|Altezza (px)|الارتفاع (px)|Высота (px)|ऊँचाई (px)
+Network name|Ağ adı|Netzwerkname|Nom du réseau|Nombre de red|Nome da rede|Nome rete|اسم الشبكة|Имя сети|नेटवर्क नाम
+Password|Parola|Passwort|Mot de passe|Contraseña|Senha|Password|كلمة المرور|Пароль|पासवर्ड
+Security|Güvenlik|Sicherheit|Sécurité|Seguridad|Segurança|Sicurezza|الأمان|Безопасность|सुरक्षा
+Open|Açık|Offen|Ouvert|Abierta|Aberta|Aperta|مفتوحة|Открытая|खुला
+Hidden network|Gizli ağ|Verstecktes Netz|Réseau masqué|Red oculta|Rede oculta|Rete nascosta|شبكة مخفية|Скрытая сеть|छिपा नेटवर्क
+Start date|Başlangıç|Startdatum|Date de début|Fecha inicial|Data inicial|Data iniziale|تاريخ البداية|Дата начала|प्रारंभ तिथि
+End date|Bitiş|Enddatum|Date de fin|Fecha final|Data final|Data finale|تاريخ النهاية|Дата окончания|समाप्ति तिथि
+International phone number|Uluslararası telefon numarası|Internationale Telefonnummer|Numéro de téléphone international|Número internacional|Número internacional|Numero internazionale|رقم هاتف دولي|Международный номер телефона|अंतरराष्ट्रीय फ़ोन नंबर
+Message (optional)|Mesaj (isteğe bağlı)|Nachricht (optional)|Message (facultatif)|Mensaje (opcional)|Mensagem (opcional)|Messaggio (facoltativo)|الرسالة (اختياري)|Сообщение (необязательно)|संदेश (वैकल्पिक)
+Solute (mg)|Çözünen (mg)|Gelöster Stoff (mg)|Soluté (mg)|Soluto (mg)|Soluto (mg)|Soluto (mg)|المذاب (mg)|Растворённое вещество (мг)|विलेय (mg)
+Water volume (L)|Su hacmi (L)|Wasservolumen (L)|Volume d’eau (L)|Volumen de agua (L)|Volume de água (L)|Volume d’acqua (L)|حجم الماء (L)|Объём воды (л)|जल आयतन (L)
+Stock concentration|Stok derişimi|Stammkonzentration|Concentration mère|Concentración madre|Concentração inicial|Concentrazione madre|تركيز المحلول الأصلي|Исходная концентрация|स्टॉक सांद्रता
+Target concentration (same unit)|Hedef derişim (aynı birim)|Zielkonzentration (gleiche Einheit)|Concentration cible (même unité)|Concentración objetivo (misma unidad)|Concentração alvo (mesma unidade)|Concentrazione desiderata (stessa unità)|التركيز المطلوب (نفس الوحدة)|Целевая концентрация (та же единица)|लक्ष्य सांद्रता (समान इकाई)
+Molar mass (g/mol)|Mol kütlesi (g/mol)|Molmasse (g/mol)|Masse molaire (g/mol)|Masa molar (g/mol)|Massa molar (g/mol)|Massa molare (g/mol)|الكتلة المولية (g/mol)|Молярная масса (г/моль)|मोलर द्रव्यमान (g/mol)
+Percentage (%)|Yüzde (%)|Prozent (%)|Pourcentage (%)|Porcentaje (%)|Porcentagem (%)|Percentuale (%)|النسبة المئوية (%)|Процент (%)|प्रतिशत (%)
+Number|Sayı|Zahl|Nombre|Número|Número|Numero|العدد|Число|संख्या
+Final volume (mL)|Son hacim (mL)|Endvolumen (mL)|Volume final (mL)|Volumen final (mL)|Volume final (mL)|Volume finale (mL)|الحجم النهائي (mL)|Конечный объём (мл)|अंतिम आयतन (mL)
+Maximum side, px|En uzun kenar (px)|Maximale Seitenlänge (px)|Côté maximal (px)|Lado máximo (px)|Lado máximo (px)|Lato massimo (px)|أقصى طول للضلع (px)|Максимальная сторона (px)|अधिकतम भुजा (px)
+Quality (JPG/WebP)|Kalite (%)|Qualität (JPG/WebP)|Qualité (JPG/WebP)|Calidad (JPG/WebP)|Qualidade (JPG/WebP)|Qualità (JPG/WebP)|الجودة (JPG/WebP)|Качество (JPG/WebP)|गुणवत्ता (JPG/WebP)
+Batch image conversion|Toplu görsel dönüştürme|Stapelkonvertierung von Bildern|Conversion d’images par lots|Conversión de imágenes por lotes|Conversão de imagens em lote|Conversione immagini in serie|تحويل الصور دفعة واحدة|Пакетное преобразование изображений|बैच चित्र रूपांतरण
+Batch progress|İşlem ilerlemesi|Stapel-Fortschritt|Progression du lot|Progreso del lote|Progresso do lote|Avanzamento serie|تقدم الدفعة|Ход пакетной обработки|बैच प्रगति
+Licenses|Lisanslar|Lizenzen|Licences|Licencias|Licenças|Licenze|التراخيص|Лицензии|लाइसेंस
+Processed in your browser; no upload.|Tarayıcıda işlenir, sunucuya yüklenmez.|Verarbeitung im Browser, kein Upload.|Traitement dans le navigateur, sans téléversement.|Procesado en tu navegador, sin subir archivos.|Processado no navegador, sem envio.|Elaborazione nel browser, nessun invio.|تتم المعالجة في متصفحك دون رفع الملفات.|Обработка в браузере без загрузки на сервер.|ब्राउज़र में प्रोसेस होता है, अपलोड नहीं।
+Your text stays in this browser.|Metniniz tarayıcınızda kalır.|Ihr Text bleibt im Browser.|Votre texte reste dans le navigateur.|Tu texto permanece en el navegador.|Seu texto fica no navegador.|Il testo rimane nel browser.|يبقى النص في متصفحك.|Текст остаётся в браузере.|आपका टेक्स्ट ब्राउज़र में रहता है।
+Detailed instructions and some messages remain in English or Turkish.|Ayrıntılı talimatların ve bazı mesajların İngilizce veya Türkçe sürümü kullanılır.|Detaillierte Anleitungen und einige Meldungen bleiben auf Englisch oder Türkisch.|Les instructions détaillées et certains messages restent en anglais ou en turc.|Las instrucciones detalladas y algunos mensajes siguen en inglés o turco.|Instruções detalhadas e algumas mensagens permanecem em inglês ou turco.|Le istruzioni dettagliate e alcuni messaggi restano in inglese o turco.|تبقى التعليمات التفصيلية وبعض الرسائل بالإنجليزية أو التركية.|Подробные инструкции и некоторые сообщения остаются на английском или турецком.|विस्तृत निर्देश और कुछ संदेश अंग्रेज़ी या तुर्की में हैं।
+Local development only. Not a public service.|Yalnızca yerel geliştirme içindir. Halka açık hizmet değildir.|Nur lokale Entwicklung. Kein öffentlicher Dienst.|Développement local uniquement. Pas de service public.|Solo desarrollo local. No es un servicio público.|Apenas desenvolvimento local. Não é serviço público.|Solo sviluppo locale. Non è un servizio pubblico.|للتطوير المحلي فقط. ليست خدمة عامة.|Только для локальной разработки. Не публичный сервис.|केवल स्थानीय विकास के लिए। सार्वजनिक सेवा नहीं।
+QR contains the Wi-Fi password. Share only with trusted people.|QR Wi-Fi parolasını içerir. Yalnızca güvendiğiniz kişilerle paylaşın.|Der QR-Code enthält das WLAN-Passwort. Nur mit vertrauenswürdigen Personen teilen.|Le QR contient le mot de passe Wi-Fi. Partagez-le uniquement avec des personnes de confiance.|El QR contiene la contraseña Wi-Fi. Compártelo solo con personas de confianza.|O QR contém a senha Wi-Fi. Compartilhe apenas com pessoas de confiança.|Il QR contiene la password Wi-Fi. Condividilo solo con persone fidate.|يحتوي رمز QR على كلمة مرور Wi-Fi. شاركه فقط مع أشخاص تثق بهم.|QR содержит пароль Wi-Fi. Делитесь только с доверенными людьми.|QR में Wi-Fi पासवर्ड है। केवल विश्वसनीय लोगों से साझा करें।
+Image-based PDF: text is not selectable or searchable.|Görsel tabanlı PDF: metin seçilemez veya aranamaz.|Bildbasierte PDF: Text kann weder ausgewählt noch durchsucht werden.|PDF sous forme d’images : texte non sélectionnable et non recherchable.|PDF de imágenes: el texto no se puede seleccionar ni buscar.|PDF em imagem: o texto não pode ser selecionado nem pesquisado.|PDF di immagini: testo non selezionabile né ricercabile.|PDF صوري: لا يمكن تحديد النص أو البحث فيه.|PDF в виде изображений: текст нельзя выделить или искать.|चित्र-आधारित PDF: पाठ चुना या खोजा नहीं जा सकता।
+Recognition language|Tanıma dili|Erkennungssprache|Langue de reconnaissance|Idioma de reconocimiento|Idioma de reconhecimento|Lingua di riconoscimento|لغة التعرف|Язык распознавания|पहचान की भाषा
+Choose audio|Ses dosyası seç|Audiodatei auswählen|Choisir un fichier audio|Elegir audio|Escolher áudio|Scegli audio|اختر ملفًا صوتيًا|Выберите аудиофайл|ऑडियो फ़ाइल चुनें
+Choose an audio file up to 10 MiB.|En fazla 10 MiB ses dosyası seçin.|Audiodatei bis 10 MiB auswählen.|Choisissez un fichier audio de 10 Mio maximum.|Elige un audio de hasta 10 MiB.|Escolha um áudio de até 10 MiB.|Scegli un audio fino a 10 MiB.|اختر ملفًا صوتيًا حتى 10 MiB.|Выберите аудио размером до 10 МиБ.|10 MiB तक की ऑडियो फ़ाइल चुनें।
+Choose a supported audio format.|Desteklenen bir ses biçimi seçin.|Wählen Sie ein unterstütztes Audioformat.|Choisissez un format audio pris en charge.|Elige un formato de audio compatible.|Escolha um formato de áudio compatível.|Scegli un formato audio supportato.|اختر تنسيقًا صوتيًا مدعومًا.|Выберите поддерживаемый аудиоформат.|समर्थित ऑडियो प्रारूप चुनें।
+Audio decoding is unavailable in this browser.|Bu tarayıcıda ses çözme desteklenmiyor.|Audiodekodierung ist in diesem Browser nicht verfügbar.|Le décodage audio est indisponible dans ce navigateur.|El navegador no permite decodificar audio.|Este navegador não permite decodificar áudio.|La decodifica audio non è disponibile in questo browser.|فك ترميز الصوت غير متاح في هذا المتصفح.|Декодирование аудио недоступно в этом браузере.|इस ब्राउज़र में ऑडियो डिकोडिंग उपलब्ध नहीं है।
+Unsupported or damaged audio file.|Desteklenmeyen veya bozuk ses dosyası.|Nicht unterstützte oder beschädigte Audiodatei.|Fichier audio non pris en charge ou endommagé.|Archivo de audio incompatible o dañado.|Arquivo de áudio incompatível ou danificado.|File audio non supportato o danneggiato.|ملف صوتي تالف أو غير مدعوم.|Неподдерживаемый или поврежденный аудиофайл.|असमर्थित या क्षतिग्रस्त ऑडियो फ़ाइल।
+Audio exceeds supported duration, channels or sample rate.|Ses, süre, kanal veya örnekleme hızı sınırını aşıyor.|Audio überschreitet Dauer-, Kanal- oder Abtastratengrenze.|Durée, canaux ou fréquence d’échantillonnage hors limites.|El audio supera los límites de duración, canales o frecuencia.|O áudio excede os limites de duração, canais ou taxa de amostragem.|L’audio supera i limiti di durata, canali o frequenza.|يتجاوز الصوت حدود المدة أو القنوات أو معدل العينات.|Превышены ограничения длительности, каналов или частоты дискретизации.|ऑडियो अवधि, चैनल या सैंपल दर की सीमा से अधिक है।
+Complete|Tamamlandı|Fertig|Terminé|Completado|Concluído|Completato|اكتمل|Готово|पूरा हुआ
+Converting…|Dönüştürülüyor…|Konvertierung…|Conversion…|Convirtiendo…|Convertendo…|Conversione…|جارٍ التحويل…|Преобразование…|रूपांतरित हो रहा है…
+Conversion failed|Dönüştürme başarısız|Konvertierung fehlgeschlagen|Échec de la conversion|Error de conversión|Falha na conversão|Conversione non riuscita|فشل التحويل|Ошибка преобразования|रूपांतरण विफल
+Invalid audio sample.|Geçersiz ses örneği.|Ungültiger Audiowert.|Échantillon audio invalide.|Muestra de audio no válida.|Amostra de áudio inválida.|Campione audio non valido.|عينة صوت غير صالحة.|Недопустимый аудиоотсчет.|अमान्य ऑडियो सैंपल।
+Choose a supported image up to 10 MiB.|En fazla 10 MiB desteklenen görsel seçin.|Wählen Sie ein unterstütztes Bild bis 10 MiB.|Choisissez une image compatible de 10 Mio maximum.|Elige una imagen compatible de hasta 10 MiB.|Escolha uma imagem compatível de até 10 MiB.|Scegli un’immagine supportata fino a 10 MiB.|اختر صورة مدعومة حتى 10 MiB.|Выберите поддерживаемое изображение до 10 МиБ.|10 MiB तक की समर्थित छवि चुनें।
+Encoding failed|Kodlama başarısız|Kodierung fehlgeschlagen|Échec de l’encodage|Error de codificación|Falha na codificação|Codifica non riuscita|فشل الترميز|Ошибка кодирования|एन्कोडिंग विफल
+Format unsupported in this browser|Bu tarayıcı biçimi desteklemiyor|Format wird von diesem Browser nicht unterstützt|Format non pris en charge par ce navigateur|Formato no compatible con este navegador|Formato incompatível com este navegador|Formato non supportato da questo browser|التنسيق غير مدعوم في هذا المتصفح|Формат не поддерживается этим браузером|इस ब्राउज़र में प्रारूप समर्थित नहीं है

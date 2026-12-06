@@ -1,0 +1,5 @@
+97 browser tools; 10 localized landing pages; 28 tools held back; no server or ads; publish=False
+PASS batch jpg two output files, pixels, order, UTF-8, ZIP CRC
+PASS batch png two output files, pixels, order, UTF-8, ZIP CRC
+PASS batch webp two output files, pixels, order, UTF-8, ZIP CRC
+PASS invalid second image: no partial download

@@ -1,0 +1,21 @@
+{
+  "version": 25,
+  "catalog_tools": 125,
+  "static_tools": 98,
+  "new_local_operations": 5,
+  "new_python_tests_passed": 6,
+  "chromium_local_bridge_passed": 5,
+  "node_passed": 80,
+  "full_python_regression": "timed out; not fully verified",
+  "static_html_pages": 994,
+  "broken_static_links": [],
+  "live_deployed": false,
+  "github_changed": false,
+  "limitations": [
+    "Local-only document studio",
+    "Partial localization",
+    "No public sandbox or license approval",
+    "No exact editable layout guarantee",
+    "No Safari or Firefox verification"
+  ]
+}

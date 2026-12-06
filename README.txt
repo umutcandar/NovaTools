@@ -1,0 +1,1 @@
+NovaTools V3 — static site. Publish this directory on a static host. PDF/HEIC/QR tools require internet access to pinned CDN libraries. Set production domain before generating sitemap and canonical tags. AdSense and Search Console require owner account verification. No ads currently.

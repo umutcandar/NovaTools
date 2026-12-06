@@ -1,0 +1,3 @@
+PASS static audit 994 HTML pages; local HTML link audit 1264 pages; public exclusion of studio scripts verified.
+Visual synthetic Word and PowerPoint rendering inspected. No pixel-identical Word layout claim.
+Encrypted Office unsupported: msoffcrypto-tool unavailable. unshare -n failed: Operation not permitted. No public sandbox.

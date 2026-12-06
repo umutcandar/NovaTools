@@ -1,0 +1,343 @@
+test_ocr (test_extra.Tests.test_ocr) ... ok
+test_zip (test_extra.Tests.test_zip) ... ok
+test_formats (test_media.Media.test_formats) ... ok
+test_formats (test_office.OfficeTests.test_formats) ... ok
+test_reject (test_office.OfficeTests.test_reject) ... ok
+test_invalid_pdf (test_v10.Integration.test_invalid_pdf) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] code 422, message Conversion failed
+127.0.0.1 - - [06/Dec/2026 05:41:58] POST /convert 422
+ok
+test_multifile_zip_rejected (test_v10.Integration.test_multifile_zip_rejected) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] code 422, message Conversion failed
+127.0.0.1 - - [06/Dec/2026 05:41:58] POST /convert 422
+ok
+test_pages (test_v10.Integration.test_pages) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] GET /pdf-word.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:58] GET /zip-create.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:58] GET /zip-extract.html 200
+ok
+test_pdf_text (test_v10.Integration.test_pdf_text) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] POST /convert 200
+ok
+test_pdf_word (test_v10.Integration.test_pdf_word) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] POST /convert 200
+ok
+test_turkish_ocr (test_v10.Integration.test_turkish_ocr) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] POST /convert 200
+ok
+test_unsafe_zip (test_v10.Integration.test_unsafe_zip) ... 127.0.0.1 - - [06/Dec/2026 05:41:58] code 422, message Conversion failed
+127.0.0.1 - - [06/Dec/2026 05:41:58] POST /convert 422
+127.0.0.1 - - [06/Dec/2026 05:41:59] code 422, message Conversion failed
+127.0.0.1 - - [06/Dec/2026 05:41:59] POST /convert 422
+127.0.0.1 - - [06/Dec/2026 05:41:59] code 422, message Conversion failed
+127.0.0.1 - - [06/Dec/2026 05:41:59] POST /convert 422
+127.0.0.1 - - [06/Dec/2026 05:41:59] code 422, message Conversion failed
+127.0.0.1 - - [06/Dec/2026 05:41:59] POST /convert 422
+ok
+test_zip_roundtrip (test_v10.Integration.test_zip_roundtrip) ... 127.0.0.1 - - [06/Dec/2026 05:41:59] POST /convert 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] POST /convert 200
+ok
+test_all_pages_and_assets (test_v11.V11.test_all_pages_and_assets) ... 127.0.0.1 - - [06/Dec/2026 05:41:59] GET /base64.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /liters-gallons.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /jpgpdf.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /rotate.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /wa.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /resistor.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /delete.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-sepia.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-dimensions.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /percent.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /text-to-binary.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /ocr.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /average.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /anywebp.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-office.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /jsonmin.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /binary-to-text.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /resize.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /htmltext.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-invert.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /speed.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdfjpg.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /about.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /text-to-codepoints.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-excel.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-word.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /density.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /zip-extract.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /split.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /unit-price.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /600.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /ratio.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /ohm.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /urlencode.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /hexdecode.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /index.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /normalize-space.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /sort-lines.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /batch-convert.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /slug-generator.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /mass-volume.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /jsoncsv.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /watt.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdfcompress.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /bmp.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /uuid-generator.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /ppm.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-flac.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-text-server.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-webm.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /cm-inches.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /zip-create.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /png.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /jpg.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /urldecode.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-watermark.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /csvjson.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /discount.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-rotate-90.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /title-case.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /codepoints-to-text.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /50kb.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-unlock.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /word-frequency.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /percent-change.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /merge.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /sentence-count.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /qr.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdftext.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /webp.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /jpeg.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-thumbnail.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /reverse.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /heic.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /json-validate.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /privacy.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /date.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-number.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /celsius-fahrenheit.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-metadata.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /dil.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-grayscale.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /markdown-escape.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-brightness.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /character-count.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /zip-list.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-images.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /20kb.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-flip-h.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /line-count.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /textlower.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-wav.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /hexencode.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /regex-escape.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /remove-duplicates.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-flip-v.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-mp3.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /zip-many.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /energy-kwh.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /median.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-rotate-180.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /extract-urls.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-contrast.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-ogg.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /extract-emails.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /remove-empty-lines.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /sha256.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /unicode-normalize.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdfpng.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /jsonpretty.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /image-square-crop.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /unzip-many.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /b64decode.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /trim-lines.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /textupper.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /gzip.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /reverse-text.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /signature.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /100kb.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /words.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /km-miles.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /html-unescape.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /fahrenheit-celsius.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /vat.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /pdf-encrypt.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /convert-mp4.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /mol.html 200
+127.0.0.1 - - [06/Dec/2026 05:41:59] GET /txtpdf.html 200
+ok
+test_batch_real_docs (test_v11.V11.test_batch_real_docs) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/batch-convert 200
+ok
+test_batch_wrong_type (test_v11.V11.test_batch_wrong_type) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/batch-convert 422
+ok
+test_cross_origin (test_v11.V11.test_cross_origin) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 403, message Forbidden
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-number 403
+ok
+test_encrypt_unlock (test_v11.V11.test_encrypt_unlock) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-encrypt 200
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-unlock 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-unlock 200
+ok
+test_excel_real_table (test_v11.V11.test_excel_real_table) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-excel 200
+ok
+test_foreign_host (test_v11.V11.test_foreign_host) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 403, message Forbidden
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-number 403
+ok
+test_images (test_v11.V11.test_images) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-images 200
+ok
+test_invalid_pdf (test_v11.V11.test_invalid_pdf) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-excel 422
+ok
+test_metadata (test_v11.V11.test_metadata) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-metadata 200
+ok
+test_number (test_v11.V11.test_number) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-number 200
+ok
+test_output_no_cache (test_v11.V11.test_output_no_cache) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-number 200
+ok
+test_rotated_pdf (test_v11.V11.test_rotated_pdf) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-watermark 200
+ok
+test_short_password (test_v11.V11.test_short_password) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-encrypt 422
+ok
+test_watermark (test_v11.V11.test_watermark) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/pdf-watermark 200
+ok
+test_zip_expansion_limit (test_v11.V11.test_zip_expansion_limit) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+ok
+test_zip_multiple (test_v11.V11.test_zip_multiple) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/zip-many 200
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 200
+ok
+test_zip_reject (test_v11.V11.test_zip_reject) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/zip-many 422
+ok
+test_zip_symlink (test_v11.V11.test_zip_symlink) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message Conversion failed: check input, password, format or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /v11/unzip-many 422
+ok
+test_bad_inputs (test_v17_pdf.PDFLocalTests.test_bad_inputs) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/split 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/split 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/delete 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/delete 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/rotate 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/pdfcompress 422
+127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/reverse 422
+ok
+test_compress_raster (test_v17_pdf.PDFLocalTests.test_compress_raster) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/pdfcompress 200
+ok
+test_cross_origin (test_v17_pdf.PDFLocalTests.test_cross_origin) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 403, message Forbidden
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/reverse 403
+ok
+test_delete (test_v17_pdf.PDFLocalTests.test_delete) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/delete 200
+ok
+test_encrypted (test_v17_pdf.PDFLocalTests.test_encrypted) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] code 422, message PDF conversion failed: check format, password or limits
+127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/reverse 422
+ok
+test_jpeg (test_v17_pdf.PDFLocalTests.test_jpeg) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/pdfjpg 200
+/mnt/data/novatools-v20/tests/test_v17_pdf.py:33: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  im=Image.open(io.BytesIO(self.post('pdfjpg',{'page':1})));self.assertEqual((im.format,im.size),('JPEG',(300,450)));self.assertLess(min(im.convert('L').getdata()),100)
+ok
+test_merge (test_v17_pdf.PDFLocalTests.test_merge) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/merge 200
+ok
+test_png (test_v17_pdf.PDFLocalTests.test_png) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/pdfpng 200
+ok
+test_reverse (test_v17_pdf.PDFLocalTests.test_reverse) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/reverse 200
+ok
+test_rotate (test_v17_pdf.PDFLocalTests.test_rotate) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/rotate 200
+ok
+test_split (test_v17_pdf.PDFLocalTests.test_split) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/split 200
+ok
+test_text (test_v17_pdf.PDFLocalTests.test_text) ... 127.0.0.1 - - [06/Dec/2026 05:42:02] POST /pdf-local/pdftext 200
+ok
+test_cross_host (test_v17_preview.PreviewTests.test_cross_host) ... 127.0.0.1 - - [06/Dec/2026 05:42:03] code 403, message Forbidden
+127.0.0.1 - - [06/Dec/2026 05:42:03] "GET / HTTP/1.1" 403 -
+ok
+test_headers (test_v17_preview.PreviewTests.test_headers) ... 127.0.0.1 - - [06/Dec/2026 05:42:03] "GET / HTTP/1.1" 200 -
+ok
+test_no_server_source (test_v17_preview.PreviewTests.test_no_server_source) ... 127.0.0.1 - - [06/Dec/2026 05:42:03] code 404, message Not Found
+127.0.0.1 - - [06/Dec/2026 05:42:03] "GET /server.py HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 05:42:03] code 404, message Not Found
+127.0.0.1 - - [06/Dec/2026 05:42:03] "GET /requirements.txt HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 05:42:03] code 404, message Not Found
+127.0.0.1 - - [06/Dec/2026 05:42:03] "GET /.git/config HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 05:42:03] code 404, message Not Found
+127.0.0.1 - - [06/Dec/2026 05:42:03] "GET /%2e%2e/secret HTTP/1.1" 404 -
+127.0.0.1 - - [06/Dec/2026 05:42:03] code 404, message Not Found
+127.0.0.1 - - [06/Dec/2026 05:42:03] "GET /convert-office.html HTTP/1.1" 404 -
+ok
+test_post_rejected (test_v17_preview.PreviewTests.test_post_rejected) ... 127.0.0.1 - - [06/Dec/2026 05:42:03] code 405, message Method Not Allowed
+127.0.0.1 - - [06/Dec/2026 05:42:03] "POST /jpeg.html HTTP/1.1" 405 -
+ok
+test_catalog (test_v18_full_local.FullLocalTests.test_catalog) ... 127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-tr.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-de.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-fr.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-es.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-pt.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-it.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-ar.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-ru.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /index-hi.html 200
+ok
+test_localized_pdf (test_v18_full_local.FullLocalTests.test_localized_pdf) ... 127.0.0.1 - - [06/Dec/2026 05:42:05] GET /split.fr.html 200
+127.0.0.1 - - [06/Dec/2026 05:42:05] POST /pdf-local/split 200
+ok
+test_no_public_full (test_v18_full_local.FullLocalTests.test_no_public_full) ... ok
+test_security (test_v18_full_local.FullLocalTests.test_security) ... 127.0.0.1 - - [06/Dec/2026 05:42:05] code 404, message Not Found
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /server.py 404
+127.0.0.1 - - [06/Dec/2026 05:42:05] code 403, message Forbidden
+127.0.0.1 - - [06/Dec/2026 05:42:05] GET /split.fr.html 403
+ok
+test_bad_sitemap (test_v19_live_check.LiveCheckTests.test_bad_sitemap) ... ok
+test_invalid_origin (test_v19_live_check.LiveCheckTests.test_invalid_origin) ... ok
+test_leaked_source_detected (test_v19_live_check.LiveCheckTests.test_leaked_source_detected) ... ok
+test_preview (test_v19_live_check.LiveCheckTests.test_preview) ... ok
+test_preview_not_public (test_v19_live_check.LiveCheckTests.test_preview_not_public) ... ok
+test_public (test_v19_live_check.LiveCheckTests.test_public) ... ok
+test_archive_expansion (test_v20_guards.Guards.test_archive_expansion) ... ok
+test_duration_reject (test_v20_guards.Guards.test_duration_reject) ... ok
+test_external_relationship (test_v20_guards.Guards.test_external_relationship) ... ok
+test_fake_playlist (test_v20_guards.Guards.test_fake_playlist) ... ok
+test_macro (test_v20_guards.Guards.test_macro) ... ok
+test_traversal (test_v20_guards.Guards.test_traversal) ... ok
+test_wrong_format (test_v20_guards.Guards.test_wrong_format) ... ok
+test_xml_entities (test_v20_guards.Guards.test_xml_entities) ... ok
+test_language_allowlist (test_v20_ocr.OcrLanguages.test_language_allowlist) ... ok
+test_language_examples (test_v20_ocr.OcrLanguages.test_language_examples) ... ok
+test_language_models (test_v20_ocr.OcrLanguages.test_language_models) ... ok
+test_csp_loosened (test_v20_preflight.PreflightSafety.test_csp_loosened) ... ok
+test_script_injection (test_v20_preflight.PreflightSafety.test_script_injection) ... ok
+test_preview (test_v20_publish.PublishTests.test_preview) ... ok
+test_public_verification_only (test_v20_publish.PublishTests.test_public_verification_only) ... ok
+test_review_and_tokens_required (test_v20_publish.PublishTests.test_review_and_tokens_required) ... ok
+test_concurrent_static_files (test_v20_static_load.LoadTest.test_concurrent_static_files) ... ok
+
+----------------------------------------------------------------------
+Ran 75 tests in 22.493s
+
+OK
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=True
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=True
+97 tools; 10 localized landing pages; 28 tools held back; local server mode=False; ads disabled; publish=False
+PASS 200 local HTTP responses, 12 concurrent clients, 1.07s; integrity verified

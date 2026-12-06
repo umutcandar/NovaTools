@@ -1,0 +1,11 @@
+test_docx_replace (test_v28_grid.GridTests.test_docx_replace) ... ok
+test_formula_reject (test_v28_grid.GridTests.test_formula_reject) ... ok
+test_grid_atomic_reject (test_v28_grid.GridTests.test_grid_atomic_reject) ... ok
+test_grid_read (test_v28_grid.GridTests.test_grid_read) ... ok
+test_grid_save (test_v28_grid.GridTests.test_grid_save) ... ok
+test_unicode_pdf (test_v28_grid.GridTests.test_unicode_pdf) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.461s
+
+OK

@@ -1,0 +1,11 @@
+test_blank_and_arithmetic (test_v30_formula.FormulaTests.test_blank_and_arithmetic) ... ok
+test_grid (test_v30_formula.FormulaTests.test_grid) ... ok
+test_recalculate (test_v30_formula.FormulaTests.test_recalculate) ... ok
+test_reject (test_v30_formula.FormulaTests.test_reject) ... ok
+test_slide_preview (test_v30_formula.FormulaTests.test_slide_preview) ... ok
+test_structured (test_v30_formula.FormulaTests.test_structured) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 3.410s
+
+OK

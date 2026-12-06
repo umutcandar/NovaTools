@@ -1,0 +1,126 @@
+# id|de|fr|es|pt|it|ar|ru|hi
+20kb|Bild auf 20 KB komprimieren|Compresser une image à 20 Ko|Comprimir imagen a 20 KB|Comprimir imagem para 20 KB|Comprimere immagine a 20 KB|ضغط صورة إلى 20 كيلوبايت|Сжать изображение до 20 КБ|चित्र को 20 KB तक संपीड़ित करें
+50kb|Bild auf 50 KB komprimieren|Compresser une image à 50 Ko|Comprimir imagen a 50 KB|Comprimir imagem para 50 KB|Comprimere immagine a 50 KB|ضغط صورة إلى 50 كيلوبايت|Сжать изображение до 50 КБ|चित्र को 50 KB तक संपीड़ित करें
+100kb|Bild auf 100 KB komprimieren|Compresser une image à 100 Ko|Comprimir imagen a 100 KB|Comprimir imagem para 100 KB|Comprimere immagine a 100 KB|ضغط صورة إلى 100 كيلوبايت|Сжать изображение до 100 КБ|चित्र को 100 KB तक संपीड़ित करें
+600|Bild auf 600 × 600 skalieren|Redimensionner à 600 × 600|Redimensionar a 600 × 600|Redimensionar para 600 × 600|Ridimensionare a 600 × 600|تغيير حجم الصورة إلى 600 × 600|Изменить размер до 600 × 600|चित्र का आकार 600 × 600 करें
+resize|Bildgröße frei ändern|Redimensionnement personnalisé|Cambiar tamaño personalizado|Redimensionamento personalizado|Ridimensionamento personalizzato|تغيير حجم الصورة حسب الطلب|Произвольный размер изображения|चित्र का कस्टम आकार
+jpg|WebP in JPG|WebP en JPG|WebP a JPG|WebP para JPG|WebP in JPG|تحويل WebP إلى JPG|WebP в JPG|WebP से JPG
+webp|PNG in WebP|PNG en WebP|PNG a WebP|PNG para WebP|PNG in WebP|تحويل PNG إلى WebP|PNG в WebP|PNG से WebP
+png|Bild in PNG|Image en PNG|Imagen a PNG|Imagem para PNG|Immagine in PNG|تحويل صورة إلى PNG|Изображение в PNG|चित्र से PNG
+wa|WhatsApp-Link erstellen|Générateur de lien WhatsApp|Generador de enlaces WhatsApp|Gerador de link WhatsApp|Generatore link WhatsApp|إنشاء رابط واتساب|Генератор ссылок WhatsApp|WhatsApp लिंक जनरेटर
+watt|Gleichstrom: Watt in Ampere|Watts CC en ampères|Vatios CC a amperios|Watts CC em amperes|Watt CC in ampere|تحويل واط التيار المستمر إلى أمبير|Ватты постоянного тока в амперы|DC वाट से एम्पियर
+ppm|PPM in verdünntem Wasser|PPM en solution aqueuse diluée|PPM en agua diluida|PPM em solução aquosa diluída|PPM in soluzione acquosa diluita|حساب PPM في محلول مائي مخفف|PPM в разбавленном водном растворе|तनु जलीय घोल में PPM
+dil|Lösungsverdünnung|Dilution de solution|Dilución de soluciones|Diluição de soluções|Diluizione di soluzioni|تخفيف المحاليل|Разбавление раствора|घोल का तनुकरण
+mol|Molaritätsrechner|Calcul de molarité|Calculadora de molaridad|Calculadora de molaridade|Calcolo della molarità|حاسبة المولارية|Калькулятор молярности|मोलरता कैलकुलेटर
+percent|Prozentrechner|Calcul de pourcentage|Calculadora de porcentajes|Calculadora de porcentagem|Calcolo percentuale|حاسبة النسبة المئوية|Калькулятор процентов|प्रतिशत कैलकुलेटर
+signature|Unterschriftsbild skalieren|Redimensionner une signature|Redimensionar firma|Redimensionar assinatura|Ridimensionare firma|تغيير حجم صورة التوقيع|Размер изображения подписи|हस्ताक्षर चित्र का आकार
+ohm|Ohmsches Gesetz|Loi d’Ohm|Ley de Ohm|Lei de Ohm|Legge di Ohm|حاسبة قانون أوم|Закон Ома|ओम का नियम
+resistor|Widerstandsfarbcode|Code couleur des résistances|Código de colores de resistencias|Código de cores de resistores|Codice colori resistori|رمز ألوان المقاومات|Цветовая маркировка резисторов|प्रतिरोधक रंग कोड
+date|Tage zwischen Daten|Jours entre deux dates|Días entre fechas|Dias entre datas|Giorni tra due date|الأيام بين تاريخين|Дни между датами|दो तारीखों के बीच दिन
+words|Wortzähler|Compteur de mots|Contador de palabras|Contador de palavras|Contatore di parole|عداد الكلمات|Счётчик слов|शब्द गणना
+base64|Text in Base64|Texte en Base64|Texto a Base64|Texto para Base64|Testo in Base64|ترميز النص إلى Base64|Текст в Base64|टेक्स्ट से Base64
+jpeg|Bild in JPG|Image en JPG|Imagen a JPG|Imagem para JPG|Immagine in JPG|تحويل صورة إلى JPG|Изображение в JPG|चित्र से JPG
+anywebp|Bild in WebP|Image en WebP|Imagen a WebP|Imagem para WebP|Immagine in WebP|تحويل صورة إلى WebP|Изображение в WebP|चित्र से WebP
+bmp|Bild in BMP|Image en BMP|Imagen a BMP|Imagem para BMP|Immagine in BMP|تحويل صورة إلى BMP|Изображение в BMP|चित्र से BMP
+csvjson|CSV in JSON|CSV en JSON|CSV a JSON|CSV para JSON|CSV in JSON|تحويل CSV إلى JSON|CSV в JSON|CSV से JSON
+jsoncsv|JSON in CSV|JSON en CSV|JSON a CSV|JSON para CSV|JSON in CSV|تحويل JSON إلى CSV|JSON в CSV|JSON से CSV
+jsonpretty|JSON formatieren|Formater JSON|Formatear JSON|Formatar JSON|Formattare JSON|تنسيق JSON|Форматирование JSON|JSON फ़ॉर्मेट करें
+b64decode|Base64 in Text|Base64 en texte|Base64 a texto|Base64 para texto|Base64 in testo|تحويل Base64 إلى نص|Base64 в текст|Base64 से टेक्स्ट
+urlencode|URL kodieren|Encoder une URL|Codificar URL|Codificar URL|Codificare URL|ترميز URL|Кодирование URL|URL एन्कोड करें
+urldecode|URL dekodieren|Décoder une URL|Decodificar URL|Decodificar URL|Decodificare URL|فك ترميز URL|Декодирование URL|URL डिकोड करें
+textupper|Großbuchstaben|Texte en majuscules|Texto en mayúsculas|Texto em maiúsculas|Testo in maiuscolo|تحويل النص إلى أحرف كبيرة|Верхний регистр|बड़े अक्षरों में टेक्स्ट
+textlower|Kleinbuchstaben|Texte en minuscules|Texto en minúsculas|Texto em minúsculas|Testo in minuscolo|تحويل النص إلى أحرف صغيرة|Нижний регистр|छोटे अक्षरों में टेक्स्ट
+hexencode|Text in Hex|Texte en hexadécimal|Texto a hexadecimal|Texto para hexadecimal|Testo in esadecimale|تحويل النص إلى سداسي عشري|Текст в HEX|टेक्स्ट से हेक्स
+hexdecode|Hex in Text|Hexadécimal en texte|Hexadecimal a texto|Hexadecimal para texto|Esadecimale in testo|تحويل سداسي عشري إلى نص|HEX в текст|हेक्स से टेक्स्ट
+jsonmin|JSON minimieren|Minifier JSON|Minificar JSON|Minificar JSON|Minimizzare JSON|تصغير JSON|Минификация JSON|JSON मिनिफ़ाई करें
+sha256|SHA-256-Hash|Hachage SHA-256|Hash SHA-256|Hash SHA-256|Hash SHA-256|تجزئة SHA-256|Хеш SHA-256|SHA-256 हैश
+gzip|Text mit GZIP komprimieren|Compresser du texte en GZIP|Comprimir texto a GZIP|Comprimir texto em GZIP|Comprimere testo in GZIP|ضغط النص بصيغة GZIP|Сжать текст в GZIP|टेक्स्ट को GZIP में संपीड़ित करें
+htmltext|HTML-Text maskieren|Échapper le texte HTML|Escapar texto HTML|Escapar texto HTML|Escape del testo HTML|ترميز رموز HTML الخاصة|Экранирование HTML|HTML टेक्स्ट एस्केप करें
+line-count|Zeilenzähler|Compteur de lignes|Contador de líneas|Contador de linhas|Contatore di righe|عداد الأسطر|Счётчик строк|पंक्ति गणना
+remove-duplicates|Doppelte Zeilen entfernen|Supprimer les lignes en double|Eliminar líneas duplicadas|Remover linhas duplicadas|Rimuovere righe duplicate|حذف الأسطر المكررة|Удалить повторяющиеся строки|दोहराई गई पंक्तियाँ हटाएँ
+sort-lines|Zeilen sortieren|Trier les lignes|Ordenar líneas|Ordenar linhas|Ordinare righe|ترتيب الأسطر|Сортировка строк|पंक्तियाँ क्रमबद्ध करें
+remove-empty-lines|Leerzeilen entfernen|Supprimer les lignes vides|Eliminar líneas vacías|Remover linhas vazias|Rimuovere righe vuote|حذف الأسطر الفارغة|Удалить пустые строки|खाली पंक्तियाँ हटाएँ
+trim-lines|Zeilenränder bereinigen|Nettoyer les bords des lignes|Recortar espacios de líneas|Remover espaços nas bordas|Rimuovere spazi ai bordi|إزالة الفراغات من أطراف الأسطر|Удалить пробелы по краям строк|पंक्तियों के किनारे की रिक्ति हटाएँ
+reverse-text|Text umkehren|Inverser le texte|Invertir texto|Inverter texto|Invertire testo|عكس النص|Обратить текст|टेक्स्ट उलटें
+character-count|Zeichenzähler|Compteur de caractères|Contador de caracteres|Contador de caracteres|Contatore di caratteri|عداد المحارف|Счётчик символов|अक्षर गणना
+slug-generator|URL-Slug erstellen|Générateur de slug URL|Generador de slug URL|Gerador de slug URL|Generatore slug URL|إنشاء اسم مختصر للرابط|Генератор URL-слигов|URL स्लग जनरेटर
+text-to-binary|Text in Binär|Texte en binaire|Texto a binario|Texto para binário|Testo in binario|تحويل النص إلى ثنائي|Текст в двоичный код|टेक्स्ट से बाइनरी
+binary-to-text|Binär in Text|Binaire en texte|Binario a texto|Binário para texto|Binario in testo|تحويل ثنائي إلى نص|Двоичный код в текст|बाइनरी से टेक्स्ट
+json-validate|JSON prüfen|Valider JSON|Validar JSON|Validar JSON|Validare JSON|التحقق من JSON|Проверка JSON|JSON सत्यापन
+unicode-normalize|Unicode NFC normalisieren|Normaliser Unicode NFC|Normalizar Unicode NFC|Normalizar Unicode NFC|Normalizzare Unicode NFC|تطبيع Unicode NFC|Нормализация Unicode NFC|Unicode NFC सामान्यीकरण
+text-to-codepoints|Text in Unicode-Codepunkte|Texte en points de code Unicode|Texto a puntos de código Unicode|Texto para pontos de código Unicode|Testo in punti di codice Unicode|تحويل النص إلى نقاط Unicode|Текст в кодовые точки Unicode|टेक्स्ट से Unicode कोड पॉइंट
+codepoints-to-text|Unicode-Codepunkte in Text|Points de code Unicode en texte|Puntos de código Unicode a texto|Pontos de código Unicode para texto|Punti di codice Unicode in testo|تحويل نقاط Unicode إلى نص|Кодовые точки Unicode в текст|Unicode कोड पॉइंट से टेक्स्ट
+image-grayscale|Bild in Graustufen|Image en niveaux de gris|Imagen en escala de grises|Imagem em tons de cinza|Immagine in scala di grigi|صورة بتدرج الرمادي|Изображение в оттенках серого|चित्र ग्रेस्केल करें
+image-invert|Bildfarben invertieren|Inverser les couleurs|Invertir colores de imagen|Inverter cores da imagem|Invertire colori immagine|عكس ألوان الصورة|Инвертировать цвета|चित्र के रंग उलटें
+image-sepia|Sepiafilter|Filtre sépia|Filtro sepia|Filtro sépia|Filtro seppia|مرشح سيبيا|Фильтр сепия|सेपिया फ़िल्टर
+image-flip-h|Bild horizontal spiegeln|Retourner horizontalement|Voltear horizontalmente|Virar horizontalmente|Ribaltare orizzontalmente|قلب الصورة أفقيًا|Отразить по горизонтали|चित्र क्षैतिज पलटें
+image-flip-v|Bild vertikal spiegeln|Retourner verticalement|Voltear verticalmente|Virar verticalmente|Ribaltare verticalmente|قلب الصورة عموديًا|Отразить по вертикали|चित्र लंबवत पलटें
+image-rotate-90|Bild um 90° drehen|Pivoter l’image de 90°|Girar imagen 90°|Girar imagem 90°|Ruotare immagine di 90°|تدوير الصورة 90°|Повернуть изображение на 90°|चित्र 90° घुमाएँ
+image-rotate-180|Bild um 180° drehen|Pivoter l’image de 180°|Girar imagen 180°|Girar imagem 180°|Ruotare immagine di 180°|تدوير الصورة 180°|Повернуть изображение на 180°|चित्र 180° घुमाएँ
+image-square-crop|Quadratischer Mittelausschnitt|Recadrage carré centré|Recorte cuadrado centrado|Recorte quadrado central|Ritaglio quadrato centrale|اقتصاص مربع مركزي|Квадратная обрезка по центру|केंद्र से वर्गाकार क्रॉप
+image-thumbnail|Vorschaubild 256 px|Miniature 256 px|Miniatura de 256 px|Miniatura de 256 px|Miniatura da 256 px|صورة مصغرة 256 بكسل|Миниатюра 256 пикселей|256 px थंबनेल
+image-dimensions|Bildabmessungen|Dimensions de l’image|Dimensiones de imagen|Dimensões da imagem|Dimensioni immagine|أبعاد الصورة|Размеры изображения|चित्र के आयाम
+image-brightness|Bildhelligkeit|Luminosité de l’image|Brillo de imagen|Brilho da imagem|Luminosità immagine|سطوع الصورة|Яркость изображения|चित्र की चमक
+image-contrast|Bildkontrast|Contraste de l’image|Contraste de imagen|Contraste da imagem|Contrasto immagine|تباين الصورة|Контраст изображения|चित्र का कंट्रास्ट
+percent-change|Prozentuale Änderung|Variation en pourcentage|Cambio porcentual|Variação percentual|Variazione percentuale|التغير المئوي|Процентное изменение|प्रतिशत परिवर्तन
+discount|Rabattrechner|Calcul de remise|Calculadora de descuentos|Calculadora de descontos|Calcolo dello sconto|حاسبة الخصم|Калькулятор скидок|छूट कैलकुलेटर
+vat|Mehrwertsteuerrechner|Calcul de TVA|Calculadora de IVA|Calculadora de IVA|Calcolo IVA|حاسبة ضريبة القيمة المضافة|Калькулятор НДС|VAT कैलकुलेटर
+unit-price|Stückpreis|Prix unitaire|Precio unitario|Preço unitário|Prezzo unitario|سعر الوحدة|Цена за единицу|इकाई मूल्य
+average|Mittelwert von drei Zahlen|Moyenne de trois valeurs|Media de tres valores|Média de três valores|Media di tre valori|متوسط ثلاث قيم|Среднее трёх значений|तीन मानों का औसत
+median|Median von drei Zahlen|Médiane de trois valeurs|Mediana de tres valores|Mediana de três valores|Mediana di tre valori|وسيط ثلاث قيم|Медиана трёх значений|तीन मानों की माध्यिका
+ratio|Verhältnis skalieren|Mise à l’échelle d’un rapport|Escalar proporción|Escalar proporção|Scalare una proporzione|تحجيم النسبة|Масштабирование пропорции|अनुपात का स्केल
+speed|Durchschnittsgeschwindigkeit|Vitesse moyenne|Velocidad media|Velocidade média|Velocità media|السرعة المتوسطة|Средняя скорость|औसत गति
+density|Dichterechner|Calcul de densité|Calculadora de densidad|Calculadora de densidade|Calcolo della densità|حاسبة الكثافة|Калькулятор плотности|घनत्व कैलकुलेटर
+mass-volume|Masse aus Dichte|Masse à partir de la densité|Masa a partir de densidad|Massa pela densidade|Massa dalla densità|حساب الكتلة من الكثافة|Масса по плотности|घनत्व से द्रव्यमान
+celsius-fahrenheit|Celsius in Fahrenheit|Celsius en Fahrenheit|Celsius a Fahrenheit|Celsius para Fahrenheit|Celsius in Fahrenheit|سيلسيوس إلى فهرنهايت|Цельсий в Фаренгейт|सेल्सियस से फ़ारेनहाइट
+fahrenheit-celsius|Fahrenheit in Celsius|Fahrenheit en Celsius|Fahrenheit a Celsius|Fahrenheit para Celsius|Fahrenheit in Celsius|فهرنهايت إلى سيلسيوس|Фаренгейт в Цельсий|फ़ारेनहाइट से सेल्सियस
+liters-gallons|Liter in US-Gallonen|Litres en gallons US|Litros a galones estadounidenses|Litros para galões americanos|Litri in galloni USA|لترات إلى غالون أمريكي|Литры в галлоны США|लीटर से US गैलन
+cm-inches|Zentimeter in Zoll|Centimètres en pouces|Centímetros a pulgadas|Centímetros para polegadas|Centimetri in pollici|سنتيمتر إلى بوصة|Сантиметры в дюймы|सेंटीमीटर से इंच
+km-miles|Kilometer in Meilen|Kilomètres en miles|Kilómetros a millas|Quilômetros para milhas|Chilometri in miglia|كيلومتر إلى ميل|Километры в мили|किलोमीटर से मील
+energy-kwh|Stromverbrauch berechnen|Calcul d’énergie électrique|Calculadora de energía eléctrica|Calculadora de energia elétrica|Calcolo energia elettrica|حاسبة الطاقة الكهربائية|Расчёт электроэнергии|विद्युत ऊर्जा कैलकुलेटर
+title-case|Wortanfänge großschreiben|Majuscule initiale des mots|Iniciales en mayúscula|Iniciais maiúsculas|Iniziali maiuscole|تكبير الحرف الأول من الكلمات|Заглавные буквы слов|शब्दों के पहले अक्षर बड़े करें
+sentence-count|Satzanzahl|Compteur de phrases|Contador de oraciones|Contador de frases|Contatore di frasi|عداد الجمل|Счётчик предложений|वाक्य गणना
+normalize-space|Leerraum normalisieren|Normaliser les espaces|Normalizar espacios|Normalizar espaços|Normalizzare spazi|توحيد المسافات|Нормализация пробелов|रिक्त स्थान सामान्य करें
+word-frequency|Worthäufigkeit|Fréquence des mots|Frecuencia de palabras|Frequência de palavras|Frequenza parole|تكرار الكلمات|Частота слов|शब्द आवृत्ति
+extract-emails|E-Mail-Adressen extrahieren|Extraire les adresses e-mail|Extraer correos electrónicos|Extrair e-mails|Estrarre indirizzi e-mail|استخراج عناوين البريد الإلكتروني|Извлечь адреса email|ईमेल पते निकालें
+extract-urls|HTTP-URLs extrahieren|Extraire les URL HTTP|Extraer URL HTTP|Extrair URLs HTTP|Estrarre URL HTTP|استخراج روابط HTTP|Извлечь HTTP-ссылки|HTTP URL निकालें
+markdown-escape|Markdown maskieren|Échapper Markdown|Escapar Markdown|Escapar Markdown|Escape Markdown|ترميز رموز Markdown|Экранирование Markdown|Markdown एस्केप करें
+html-unescape|HTML-Entitäten dekodieren|Décoder les entités HTML|Decodificar entidades HTML|Decodificar entidades HTML|Decodificare entità HTML|فك ترميز كيانات HTML|Декодировать HTML-сущности|HTML एंटिटी डिकोड करें
+uuid-generator|Zufällige UUID v4|UUID v4 aléatoire|UUID v4 aleatorio|UUID v4 aleatório|UUID v4 casuale|إنشاء UUID v4 عشوائي|Случайный UUID v4|यादृच्छिक UUID v4
+regex-escape|Regex-Zeichen maskieren|Échapper les caractères regex|Escapar caracteres regex|Escapar caracteres regex|Escape caratteri regex|ترميز رموز التعبير النمطي|Экранирование regex|Regex अक्षर एस्केप करें
+qr|WLAN-QR-Code|Code QR Wi-Fi|Código QR Wi-Fi|Código QR Wi-Fi|Codice QR Wi-Fi|رمز QR لشبكة Wi-Fi|QR-код Wi-Fi|Wi-Fi QR कोड
+txtpdf|Text in PDF (bildbasiert)|Texte en PDF (image)|Texto a PDF (imagen)|Texto para PDF (imagem)|Testo in PDF (immagine)|تحويل النص إلى PDF صوري|Текст в PDF (изображения)|टेक्स्ट से PDF (चित्र आधारित)
+jpgpdf|JPG in PDF|JPG en PDF|JPG a PDF|JPG para PDF|JPG in PDF|تحويل JPG إلى PDF|JPG в PDF|JPG से PDF
+zip-create|ZIP aus einer Datei erstellen|Créer un ZIP à partir d’un fichier|Crear ZIP de un archivo|Criar ZIP de um arquivo|Creare ZIP da un file|إنشاء ZIP من ملف واحد|Создать ZIP из одного файла|एक फ़ाइल से ZIP बनाएँ
+zip-many|ZIP aus mehreren Dateien|Créer un ZIP de plusieurs fichiers|Crear ZIP de varios archivos|Criar ZIP de vários arquivos|Creare ZIP da più file|إنشاء ZIP من عدة ملفات|Создать ZIP из нескольких файлов|कई फ़ाइलों से ZIP बनाएँ
+zip-list|ZIP-Inhalt auflisten|Lister le contenu ZIP|Listar contenido ZIP|Listar conteúdo ZIP|Elencare contenuto ZIP|عرض محتويات ZIP|Список содержимого ZIP|ZIP सामग्री सूची
+zip-extract|ZIP mit einer Datei entpacken|Extraire un ZIP à fichier unique|Extraer ZIP de un archivo|Extrair ZIP de um arquivo|Estrarre ZIP a file singolo|استخراج ZIP بملف واحد|Распаковать ZIP с одним файлом|एक फ़ाइल वाला ZIP निकालें
+unzip-many|ZIP-Dateien entpacken|Extraire les fichiers ZIP|Extraer archivos ZIP|Extrair arquivos ZIP|Estrarre file ZIP|استخراج ملفات ZIP|Распаковать файлы ZIP|ZIP फ़ाइलें निकालें
+heic|HEIC in JPG|HEIC en JPG|HEIC a JPG|HEIC para JPG|HEIC in JPG|HEIC إلى JPG|HEIC в JPG|HEIC से JPG
+merge|PDF zusammenführen|Fusionner des PDF|Unir PDF|Juntar PDF|Unire PDF|دمج ملفات PDF|Объединить PDF|PDF मर्ज करें
+split|PDF-Seiten extrahieren|Extraire des pages PDF|Extraer páginas PDF|Extrair páginas PDF|Estrarre pagine PDF|استخراج صفحات PDF|Извлечь страницы PDF|PDF पृष्ठ निकालें
+pdfjpg|PDF in JPG|PDF en JPG|PDF a JPG|PDF para JPG|PDF in JPG|PDF إلى JPG|PDF в JPG|PDF से JPG
+rotate|PDF drehen|Pivoter un PDF|Girar PDF|Girar PDF|Ruotare PDF|تدوير PDF|Повернуть PDF|PDF घुमाएँ
+delete|PDF-Seiten löschen|Supprimer des pages PDF|Eliminar páginas PDF|Excluir páginas PDF|Eliminare pagine PDF|حذف صفحات PDF|Удалить страницы PDF|PDF पृष्ठ हटाएँ
+reverse|PDF-Seitenreihenfolge umkehren|Inverser l’ordre des pages PDF|Invertir orden de páginas PDF|Inverter ordem das páginas PDF|Invertire ordine pagine PDF|عكس ترتيب صفحات PDF|Обратить порядок страниц PDF|PDF पृष्ठ क्रम उलटें
+pdftext|PDF in Text|PDF en texte|PDF a texto|PDF para texto|PDF in testo|PDF إلى نص|PDF в текст|PDF से टेक्स्ट
+pdfpng|PDF in PNG|PDF en PNG|PDF a PNG|PDF para PNG|PDF in PNG|PDF إلى PNG|PDF в PNG|PDF से PNG
+pdfcompress|PDF komprimieren (Raster)|Compresser PDF (image)|Comprimir PDF (imagen)|Comprimir PDF (imagem)|Comprimere PDF (immagine)|ضغط PDF صوري|Сжать PDF (растровый)|PDF संपीड़ित करें (चित्र आधारित)
+convert-flac|FLAC-Konverter|Convertisseur FLAC|Convertidor FLAC|Conversor FLAC|Convertitore FLAC|محول FLAC|Конвертер FLAC|FLAC कन्वर्टर
+convert-mp3|MP3-Konverter|Convertisseur MP3|Convertidor MP3|Conversor MP3|Convertitore MP3|محول MP3|Конвертер MP3|MP3 कन्वर्टर
+convert-mp4|MP4-Konverter|Convertisseur MP4|Convertidor MP4|Conversor MP4|Convertitore MP4|محول MP4|Конвертер MP4|MP4 कन्वर्टर
+convert-office|Office in PDF|Office en PDF|Office a PDF|Office para PDF|Office in PDF|Office إلى PDF|Office в PDF|Office से PDF
+convert-ogg|OGG-Konverter|Convertisseur OGG|Convertidor OGG|Conversor OGG|Convertitore OGG|محول OGG|Конвертер OGG|OGG कन्वर्टर
+convert-wav|WAV-Konverter|Convertisseur WAV|Convertidor WAV|Conversor WAV|Convertitore WAV|محول WAV|Конвертер WAV|WAV कन्वर्टर
+convert-webm|WebM-Konverter|Convertisseur WebM|Convertidor WebM|Conversor WebM|Convertitore WebM|محول WebM|Конвертер WebM|WebM कन्वर्टर
+ocr|Bild-OCR|OCR d’image|OCR de imagen|OCR de imagem|OCR immagine|استخراج النص من صورة|OCR изображения|चित्र OCR
+pdf-text-server|PDF in Text (Server)|PDF en texte (serveur)|PDF a texto (servidor)|PDF para texto (servidor)|PDF in testo (server)|PDF إلى نص (خادم)|PDF в текст (сервер)|PDF से टेक्स्ट (सर्वर)
+pdf-word|PDF in Word|PDF en Word|PDF a Word|PDF para Word|PDF in Word|PDF إلى Word|PDF в Word|PDF से Word
+pdf-excel|PDF-Tabellen in Excel|Tableaux PDF en Excel|Tablas PDF a Excel|Tabelas PDF para Excel|Tabelle PDF in Excel|جداول PDF إلى Excel|Таблицы PDF в Excel|PDF टेबल से Excel
+pdf-encrypt|PDF mit Passwort schützen|Protéger PDF par mot de passe|Proteger PDF con contraseña|Proteger PDF com senha|Proteggere PDF con password|حماية PDF بكلمة مرور|Защитить PDF паролем|PDF पासवर्ड से सुरक्षित करें
+pdf-unlock|PDF mit bekanntem Passwort öffnen|Déverrouiller PDF avec mot de passe connu|Desbloquear PDF con contraseña conocida|Desbloquear PDF com senha conhecida|Sbloccare PDF con password nota|فتح PDF بكلمة مرور معروفة|Разблокировать PDF известным паролем|ज्ञात पासवर्ड से PDF खोलें
+pdf-watermark|PDF-Wasserzeichen hinzufügen|Ajouter un filigrane PDF|Añadir marca de agua PDF|Adicionar marca d’água PDF|Aggiungere filigrana PDF|إضافة علامة مائية إلى PDF|Добавить водяной знак PDF|PDF में वॉटरमार्क जोड़ें
+pdf-number|PDF-Seitennummern hinzufügen|Numéroter les pages PDF|Numerar páginas PDF|Numerar páginas PDF|Numerare pagine PDF|ترقيم صفحات PDF|Нумерация страниц PDF|PDF पृष्ठ संख्या जोड़ें
+pdf-metadata|PDF-Metadaten löschen|Effacer les métadonnées PDF|Borrar metadatos PDF|Apagar metadados PDF|Rimuovere metadati PDF|مسح بيانات PDF الوصفية|Удалить метаданные PDF|PDF मेटाडेटा हटाएँ
+pdf-images|PDF-Bilder extrahieren|Extraire les images PDF|Extraer imágenes PDF|Extrair imagens PDF|Estrarre immagini PDF|استخراج الصور من PDF|Извлечь изображения PDF|PDF से चित्र निकालें
+batch-convert|Dateien stapelweise konvertieren|Conversion de fichiers par lots|Conversión de archivos por lotes|Conversão de arquivos em lote|Conversione file in serie|تحويل الملفات دفعة واحدة|Пакетный конвертер файлов|बैच फ़ाइल कन्वर्टर

@@ -1,0 +1,15 @@
+127.0.0.1 - - [06/Dec/2026 13:31:30] POST /document-studio/word-auto 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS word-auto
+127.0.0.1 - - [06/Dec/2026 13:32:46] POST /document-studio/word-auto-report 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS word-auto-report
+127.0.0.1 - - [06/Dec/2026 13:33:01] POST /document-studio/word-batch 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS word-batch
+127.0.0.1 - - [06/Dec/2026 13:33:20] POST /document-studio/word-pdf-batch 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS word-pdf-batch
+127.0.0.1 - - [06/Dec/2026 13:33:54] POST /document-studio/word-pdfa 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS word-pdfa

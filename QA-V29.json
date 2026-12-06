@@ -1,0 +1,23 @@
+{
+  "version": 29,
+  "catalog_tools": 125,
+  "static_tools": 98,
+  "local_document_actions": 44,
+  "new_endpoints": 4,
+  "new_python_tests_passed": 5,
+  "targeted_python_tests_passed": 34,
+  "javascript_tests_passed": 80,
+  "browser_scenarios_passed": 3,
+  "static_html_pages": 994,
+  "static_preflight": "passed; all 1016 files identical to V28",
+  "full_python_regression": "attempt interrupted; not certified",
+  "limitations": [
+    "Excel formulas remain read-only; new UI cells literal text; A1:L20; 8 edits per save",
+    "Slide original preview only; 30 slides, 8 direct text runs per slide save; no live layout editing",
+    "PDF unique supported horizontal text; alternative font; not secure redaction",
+    "Local English/Turkish; no live deployment, commercial licensing or Docker verification"
+  ],
+  "github_changed": false,
+  "live_deployed": false,
+  "source_files": 385
+}

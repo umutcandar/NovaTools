@@ -1,0 +1,9 @@
+98 tools; 10 localized landing pages; 27 tools held back; local server mode=False; ads disabled; publish=False
+PASS CSV formula mitigation, numeric fidelity, escaping, empty columns and stale download
+PASS wrong canvas MIME rejected
+PASS legacy image stale output cleared
+PASS image slider invalidates previous result
+PASS calculator stale result cleared
+PASS English and Turkish text casing and stale result
+PASS explicit English selection overrides stored Turkish preference
+PASS batch settings invalidate old ZIP

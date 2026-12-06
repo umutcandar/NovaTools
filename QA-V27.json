@@ -1,0 +1,26 @@
+{
+  "version": 27,
+  "catalog_tools": 125,
+  "static_tools": 98,
+  "new_local_operations": 4,
+  "new_python_tests_passed": 8,
+  "v26_regression_tests_passed": 15,
+  "node_tests_passed": 80,
+  "new_browser_local_worker_scenarios_passed": 4,
+  "static_html_pages": 994,
+  "static_preflight": "passed",
+  "full_python_regression": "not rerun",
+  "docker": "copy list updated; not built/run",
+  "github_changed": false,
+  "live_deployed": false,
+  "source_files": 364,
+  "limitations": [
+    "English/Turkish advanced UI",
+    "OCR redaction recreates text; does not retain original text layer",
+    "Excel restricted to existing cells in simple formula-free workbooks",
+    "PowerPoint unique whole run only; layout review required",
+    "DOCX partial text recovery only",
+    "Encrypted Office unsupported",
+    "No public isolation, licensing approval, live HTTPS or Safari/Firefox test"
+  ]
+}

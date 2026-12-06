@@ -1,0 +1,30 @@
+{
+  "version": 26,
+  "catalog_tools": 125,
+  "static_tools": 98,
+  "new_local_operations": 10,
+  "new_python_tests_passed": 15,
+  "new_browser_local_worker_scenarios_passed": 10,
+  "node_tests_passed": 80,
+  "static_html_pages": 994,
+  "static_preflight": "passed",
+  "full_python_regression": {
+    "status": "timed out before completion",
+    "observed_completed_passes": 96,
+    "observed_failure_lines": []
+  },
+  "docker_command_construction": "tested; actual container not run",
+  "github_changed": false,
+  "live_deployed": false,
+  "limitations": [
+    "Local only",
+    "English/Turkish advanced UI",
+    "ASCII span edit and form text only",
+    "Image-only region removal; remaining visible data requires review",
+    "Index-based pixel comparison",
+    "Office archive repack, not corrupt-data repair",
+    "Encrypted Office unsupported",
+    "No production isolation or licensing approval",
+    "No Safari/Firefox or live HTTPS verification"
+  ]
+}

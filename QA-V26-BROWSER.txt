@@ -1,0 +1,22 @@
+127.0.0.1 - - [06/Dec/2026 09:15:27] POST /document-studio/pdf-preview 200
+127.0.0.1 - - [06/Dec/2026 09:15:28] POST /document-studio/redact-raster 200
+125 tools; 10 localized landing pages; 0 tools held back; local server mode=True; ads disabled; publish=False
+PASS redact-raster
+127.0.0.1 - - [06/Dec/2026 09:15:30] POST /document-studio/replace-text 200
+PASS replace-text
+127.0.0.1 - - [06/Dec/2026 09:15:32] POST /document-studio/form-create 200
+PASS form-create
+127.0.0.1 - - [06/Dec/2026 09:15:34] POST /document-studio/form-fill 200
+PASS form-fill
+127.0.0.1 - - [06/Dec/2026 09:15:36] POST /document-studio/form-list 200
+PASS form-list
+127.0.0.1 - - [06/Dec/2026 09:15:37] POST /document-studio/compare-pdf 200
+PASS compare-pdf
+127.0.0.1 - - [06/Dec/2026 09:15:39] POST /document-studio/pdf-preview 200
+PASS pdf-preview
+127.0.0.1 - - [06/Dec/2026 09:15:43] POST /document-studio/office-preview 200
+PASS office-preview
+127.0.0.1 - - [06/Dec/2026 09:15:45] POST /document-studio/office-audit 200
+PASS office-audit
+127.0.0.1 - - [06/Dec/2026 09:15:47] POST /document-studio/office-repack 200
+PASS office-repack

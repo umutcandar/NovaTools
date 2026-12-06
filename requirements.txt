@@ -1,0 +1,10 @@
+Pillow
+python-docx
+PyMuPDF>=1.26.7,<2
+openpyxl>=3.1,<4
+
+pypdf>=5,<7
+
+python-pptx>=1,<2
+
+lxml>=5,<7

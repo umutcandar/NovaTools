@@ -1,0 +1,5 @@
+98 tools; 10 localized landing pages; 27 tools held back; local server mode=False; ads disabled; publish=False
+PASS .wav tr 44.1kHz stereo PCM WAV
+PASS .mp3 de 44.1kHz stereo PCM WAV
+PASS .flac ar 44.1kHz stereo PCM WAV
+PASS corrupt audio rejected

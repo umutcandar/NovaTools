@@ -1,0 +1,21 @@
+test_compare (test_v26_edit.EditTests.test_compare) ... ok
+test_compare_different_sizes (test_v26_edit.EditTests.test_compare_different_sizes) ... ok
+test_form_roundtrip (test_v26_edit.EditTests.test_form_roundtrip) ... ok
+test_invalid (test_v26_edit.EditTests.test_invalid) ... ok
+test_office_audit_repack (test_v26_edit.EditTests.test_office_audit_repack) ... ok
+test_office_preview (test_v26_edit.EditTests.test_office_preview) ... ok
+test_office_preview_spreadsheet_and_slides (test_v26_edit.EditTests.test_office_preview_spreadsheet_and_slides) ... ok
+test_pdf_preview (test_v26_edit.EditTests.test_pdf_preview) ... ok
+test_redaction (test_v26_edit.EditTests.test_redaction) ... ok
+test_redaction_rotated (test_v26_edit.EditTests.test_redaction_rotated) ... ok
+test_replace (test_v26_edit.EditTests.test_replace) ... ok
+test_two_column (test_v26_edit.EditTests.test_two_column) ... ok
+test_container_command (test_v26_guard.WorkerGuardTests.test_container_command) ... ok
+test_safe_result (test_v26_guard.WorkerGuardTests.test_safe_result) ... ok
+test_symlink_hardlink_size (test_v26_guard.WorkerGuardTests.test_symlink_hardlink_size) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 7.783s
+
+OK
+Consider using the pymupdf_layout package for a greatly improved page layout analysis.

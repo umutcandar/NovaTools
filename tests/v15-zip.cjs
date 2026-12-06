@@ -1,0 +1,11 @@
+const test=require('node:test'), assert=require('node:assert/strict');const {zip}=require('../release/local-files.js');const {read,extract}=require('../release/zip-reader.js');
+const make=async()=>new Uint8Array(await (await zip([new File(['Türkçe '.repeat(1000)],'ölçüm.txt'),new File([Uint8Array.from({length:256},(_,i)=>i)],'bin.dat'),new File([''],'empty.txt')])).arrayBuffer());
+const wrap=b=>new File([b],'a.zip');const central=b=>new DataView(b.buffer).getUint32(b.length-6,true);
+test('extract UTF-8, compressed, binary and zero-byte files',async()=>{const es=await read(wrap(await make()));assert.deepEqual(es.map(x=>x.name),['ölçüm.txt','bin.dat','empty.txt']);assert.equal(await (await extract(es[0])).text(),'Türkçe '.repeat(1000));assert.deepEqual(new Uint8Array(await (await extract(es[1])).arrayBuffer()),Uint8Array.from({length:256},(_,i)=>i));assert.equal((await extract(es[2])).size,0)});
+test('corrupt content fails CRC',async()=>{let b=new Uint8Array(await (await zip([new File(['abc'],'a.txt')])).arrayBuffer());b[35]^=1;let [e]=await read(wrap(b));await assert.rejects(extract(e),/CRC/)});
+test('reject path traversal in directory',async()=>{let b=await make(),p=central(b);b.set(new TextEncoder().encode('../'),p+46);await assert.rejects(read(wrap(b)),/Unsafe/)});
+test('reject encrypted archive',async()=>{let b=await make();b[central(b)+8]|=1;await assert.rejects(read(wrap(b)),/unsupported/i)});
+test('reject declared expansion beyond 50 MiB',async()=>{let b=await make();new DataView(b.buffer).setUint32(central(b)+24,51*1024*1024,true);await assert.rejects(read(wrap(b)),/size exceeds/)});
+test('reject mismatching local metadata',async()=>{let b=await make();b[14]^=1;await assert.rejects(read(wrap(b)),/mismatch/)});
+test('reject truncated archive',async()=>{let b=await make();await assert.rejects(read(wrap(b.slice(0,-1))),/Invalid/)});
+test('stream stops at lying declared size',async()=>{let b=await make(),v=new DataView(b.buffer),p=central(b);v.setUint32(p+24,1,true);v.setUint32(22,1,true);let [e]=await read(wrap(b));await assert.rejects(extract(e),/size exceeds/)});

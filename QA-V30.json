@@ -1,0 +1,25 @@
+{
+  "version": 30,
+  "catalog_tools": 125,
+  "static_tools": 98,
+  "local_document_actions": 47,
+  "new_endpoints": 3,
+  "new_python_tests_passed": 6,
+  "targeted_python_tests_passed": 40,
+  "javascript_tests_passed": 80,
+  "new_browser_scenarios_passed": 2,
+  "prior_browser_scenarios_passed": 3,
+  "static_html_pages": 994,
+  "static_preflight": "passed",
+  "static_identical_to_v29": true,
+  "full_python_regression": "not rerun",
+  "source_files": 397,
+  "github_changed": false,
+  "live_deployed": false,
+  "limitations": [
+    "single sheet A1:L20 numeric subset, 8 edits; no cross-sheet or advanced formulas; approximate floating point",
+    "PowerPoint preview on demand, not live editing; LibreOffice rendering may differ",
+    "undo/redo 40 changes in session only",
+    "local English/Turkish; Docker, licensing, Safari/Firefox and live hosting not verified"
+  ]
+}

@@ -1,0 +1,172 @@
+TAP version 13
+# Subtest: hexencode
+ok 1 - hexencode
+  ---
+  duration_ms: 2.260998
+  type: 'test'
+  ...
+# Subtest: hexdecode
+ok 2 - hexdecode
+  ---
+  duration_ms: 0.572813
+  type: 'test'
+  ...
+# Subtest: jsonmin
+ok 3 - jsonmin
+  ---
+  duration_ms: 0.165653
+  type: 'test'
+  ...
+# Subtest: sha256
+ok 4 - sha256
+  ---
+  duration_ms: 7.266878
+  type: 'test'
+  ...
+# Subtest: htmltext
+ok 5 - htmltext
+  ---
+  duration_ms: 1.22978
+  type: 'test'
+  ...
+# Subtest: gzip roundtrip
+ok 6 - gzip roundtrip
+  ---
+  duration_ms: 23.36586
+  type: 'test'
+  ...
+# Subtest: invalid hex
+ok 7 - invalid hex
+  ---
+  duration_ms: 0.385906
+  type: 'test'
+  ...
+# Subtest: invalid JSON
+ok 8 - invalid JSON
+  ---
+  duration_ms: 0.313869
+  type: 'test'
+  ...
+# Subtest: line-count
+ok 9 - line-count
+  ---
+  duration_ms: 1.658144
+  type: 'test'
+  ...
+# Subtest: remove-duplicates
+ok 10 - remove-duplicates
+  ---
+  duration_ms: 0.340492
+  type: 'test'
+  ...
+# Subtest: sort-lines
+ok 11 - sort-lines
+  ---
+  duration_ms: 0.128439
+  type: 'test'
+  ...
+# Subtest: remove-empty-lines
+ok 12 - remove-empty-lines
+  ---
+  duration_ms: 0.20601
+  type: 'test'
+  ...
+# Subtest: trim-lines
+ok 13 - trim-lines
+  ---
+  duration_ms: 0.183756
+  type: 'test'
+  ...
+# Subtest: reverse-text
+ok 14 - reverse-text
+  ---
+  duration_ms: 12.042813
+  type: 'test'
+  ...
+# Subtest: character-count
+ok 15 - character-count
+  ---
+  duration_ms: 0.267546
+  type: 'test'
+  ...
+# Subtest: slug-generator
+ok 16 - slug-generator
+  ---
+  duration_ms: 0.634689
+  type: 'test'
+  ...
+# Subtest: text-to-binary
+ok 17 - text-to-binary
+  ---
+  duration_ms: 0.792864
+  type: 'test'
+  ...
+# Subtest: binary-to-text
+ok 18 - binary-to-text
+  ---
+  duration_ms: 0.641293
+  type: 'test'
+  ...
+# Subtest: json-validate
+ok 19 - json-validate
+  ---
+  duration_ms: 0.149338
+  type: 'test'
+  ...
+# Subtest: unicode-normalize
+ok 20 - unicode-normalize
+  ---
+  duration_ms: 0.080721
+  type: 'test'
+  ...
+# Subtest: text-to-codepoints
+ok 21 - text-to-codepoints
+  ---
+  duration_ms: 0.077224
+  type: 'test'
+  ...
+# Subtest: codepoints-to-text
+ok 22 - codepoints-to-text
+  ---
+  duration_ms: 0.305304
+  type: 'test'
+  ...
+# Subtest: UTF-8 Turkish roundtrip
+ok 23 - UTF-8 Turkish roundtrip
+  ---
+  duration_ms: 0.147577
+  type: 'test'
+  ...
+# Subtest: invalid binary
+ok 24 - invalid binary
+  ---
+  duration_ms: 0.183287
+  type: 'test'
+  ...
+# Subtest: invalid UTF-8
+ok 25 - invalid UTF-8
+  ---
+  duration_ms: 0.081719
+  type: 'test'
+  ...
+# Subtest: invalid JSON
+ok 26 - invalid JSON
+  ---
+  duration_ms: 0.068805
+  type: 'test'
+  ...
+# Subtest: invalid Unicode
+ok 27 - invalid Unicode
+  ---
+  duration_ms: 0.06154
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87.607591

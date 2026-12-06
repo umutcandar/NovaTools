@@ -1,0 +1,13 @@
+98 tools; 10 localized landing pages; 27 tools held back; local server mode=False; ads disabled; publish=False
+PASS 980 tool locale pages and same-tool selectors; 994 HTML audit
+PASS en calculation, text output, legacy image UI and mobile layout
+PASS tr calculation, text output, legacy image UI and mobile layout
+PASS de calculation, text output, legacy image UI and mobile layout
+PASS fr calculation, text output, legacy image UI and mobile layout
+PASS es calculation, text output, legacy image UI and mobile layout
+PASS pt calculation, text output, legacy image UI and mobile layout
+PASS it calculation, text output, legacy image UI and mobile layout
+PASS ar calculation, text output, legacy image UI and mobile layout
+PASS ru calculation, text output, legacy image UI and mobile layout
+PASS hi calculation, text output, legacy image UI and mobile layout
+PASS favorites use same ID across languages

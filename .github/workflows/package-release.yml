@@ -1,0 +1,55 @@
+name: Package reviewed static release
+on:
+  workflow_dispatch:
+    inputs:
+      domain:
+        description: Verified HTTPS origin (no path)
+        required: true
+      operator:
+        description: Actual public site operator
+        required: true
+      contact:
+        description: Public support email
+        required: true
+      reviewed:
+        description: Confirm ownership, legal copy and release review
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+jobs:
+  package:
+    if: inputs.reviewed
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/*.cjs
+      - run: pip install Pillow pypdf playwright opencv-python-headless
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/release_check.py
+      - run: python tests/v14_release.py
+      - run: python tests/v15_browser.py
+      - run: python tests/v16_browser.py
+      - run: python tests/v17_batch_browser.py
+      - run: python tests/v18_locale.py
+      - run: python tests/v19_locale_policy.py
+      - run: python tests/v20_browser.py
+      - run: python -m unittest discover -s tests -p test_v19_live_check.py
+      - name: Build artifact only (does not deploy)
+        env:
+          DOMAIN: ${{ inputs.domain }}
+          OPERATOR: ${{ inputs.operator }}
+          CONTACT: ${{ inputs.contact }}
+        run: python release/build.py --out "$RUNNER_TEMP/novatools-release" --domain "$DOMAIN" --operator "$OPERATOR" --contact "$CONTACT" --publish
+      - run: python release/preflight.py "$RUNNER_TEMP/novatools-release" --publish --report "$RUNNER_TEMP/novatools-preflight.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-static-release
+          path: ${{ runner.temp }}/novatools-release
