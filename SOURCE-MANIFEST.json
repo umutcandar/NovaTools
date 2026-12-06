@@ -1333,8 +1333,8 @@
     },
     {
       "path": "release/build.py",
-      "sha256": "d87a9ecb1934e1f1011c47cef1ddb3f7cba8346f5f29c3ed4201be924df1330c",
-      "bytes": 11436
+      "sha256": "13e36b8fdf82550d2adf1085f8e5fd29142a6bd4e75d03a77620bfff967b6778",
+      "bytes": 11619
     },
     {
       "path": "release/enhance.py",
@@ -1348,8 +1348,8 @@
     },
     {
       "path": "release/full_local.py",
-      "sha256": "eada6b968908321bcdcdb047ab1d080ebdd7b467902a05e37c03ca925f5a2d8d",
-      "bytes": 4010
+      "sha256": "669dfead958be8e3ff4db681d73778f388a9673a4e05a17d12018f61a6898355",
+      "bytes": 4635
     },
     {
       "path": "release/full_preview.py",
@@ -1663,8 +1663,8 @@
     },
     {
       "path": "tests/test_v18_full_local.py",
-      "sha256": "3906ab06c3ea39559cdd1e1bc5ec70c970ae9915d4a2c9df9b3316b9bd4d28e0",
-      "bytes": 2672
+      "sha256": "e72b22a505bef850242d3ce928c446cd9ffc2c7ba19d0922749484ce1980bff6",
+      "bytes": 2977
     },
     {
       "path": "tests/test_v19_live_check.py",
@@ -1688,8 +1688,8 @@
     },
     {
       "path": "tests/test_v20_publish.py",
-      "sha256": "e2e93df9d6a7609d744d848492e547f8824c7ccd2b63695b67f09679d375b140",
-      "bytes": 2364
+      "sha256": "fba8aaa16926bb241092682e628c64cf8355494962ca9b4459d3e2c1fdbdec88",
+      "bytes": 2472
     },
     {
       "path": "tests/test_v20_static_load.py",

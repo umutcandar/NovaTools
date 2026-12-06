@@ -1,4 +1,4 @@
-import base64,io,json,threading,tempfile,unittest,urllib.request,urllib.error
+import base64,io,json,re,threading,tempfile,unittest,urllib.request,urllib.error
 from pathlib import Path
 from http.server import HTTPServer
 from release.build import build
@@ -21,6 +21,7 @@ class FullLocalTests(unittest.TestCase):
    with urllib.request.urlopen(self.url+name) as r:self.assertEqual(r.read().count(b'data-category='),125);self.assertIn('noindex',r.headers['X-Robots-Tag'])
  def test_local_tools_note_removed(self):
   self.assertNotIn('local-tools-note',(self.root/'index.html').read_text());self.assertNotIn('local-tools-note',(self.root/'index-tr.html').read_text());self.assertIn('rel="icon"',(self.root/'pdf-word.html').read_text())
+  s=(self.root/'index-tr.html').read_text();hrefs=re.findall(r'href="([a-z0-9-]+)(?:\.[a-z]{2})?\.html" data-category',s);self.assertEqual(hrefs[:4],['pdf-word','convert-office','pdf-excel','batch-convert']);self.assertIn('data-filter="office"',s);self.assertEqual(s.count('data-category="office"'),4)
  def test_localized_pdf(self):
   with urllib.request.urlopen(self.url+'split.fr.html') as r:self.assertIn('Extraire des pages PDF'.encode(),r.read())
   with fitz.open() as doc:

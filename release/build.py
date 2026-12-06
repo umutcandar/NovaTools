@@ -77,7 +77,7 @@ def build(out,domain=None,*,publish=False,operator=None,contact=None,full_local=
   for name in sorted([x['id']+'.html' for x in cards]+['index.html','about.html','privacy.html']):ET.SubElement(ET.SubElement(tree,'{'+ns+'}url'),'{'+ns+'}loc').text=domain+'/'+name
   # Preview-only: generated offline as a review file, not advertised in robots.txt.
   ET.ElementTree(tree).write(out/'sitemap-preview.xml',encoding='utf-8',xml_declaration=True)
- heldback=[c for c in p.cards if c['id'] not in {x['id'] for x in cards}]
+ heldback=[c for c in p.cards if c['id'] not in {x['id'] for x in cards}];heldback.sort(key=lambda c:(['pdf-word','convert-office','pdf-excel','batch-convert'].index(c['id']) if c['id'] in ('pdf-word','convert-office','pdf-excel','batch-convert') else 99))
  enhance(out,cards,domain,publish,operator,contact,heldback=heldback)
  try:
   from .localize import localize

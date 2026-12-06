@@ -20,8 +20,12 @@ def add_local(out,cards,all_cards):
   (out/(key+'.html')).write_text(s)
  langs=json.loads((ROOT/'release/i18n.json').read_text());esc=html.escape
  for lang,t in langs.items():
-  f=out/('index.html' if lang=='en' else f'index-{lang}.html');s=f.read_text();tiles=''.join(f'<a href="{c["id"]}.html" data-category="utility" data-search="{esc(c["search"],quote=True)}"><span class="category-tag">{esc(t[8])}</span><strong>{esc(c["en"])}</strong><small>{esc(c["tr"])}</small></a>' for c in extra)
+  f=out/('index.html' if lang=='en' else f'index-{lang}.html');s=f.read_text()
+  office_ids=['pdf-word','convert-office','pdf-excel','batch-convert'];office=sorted((c for c in extra if c['id'] in office_ids),key=lambda c:office_ids.index(c['id']));rest=[c for c in extra if c['id'] not in office_ids]
+  def tile(c,cat):return f'<a href="{c["id"]}.html" data-category="{cat}" data-search="{esc(c["search"],quote=True)}"><span class="category-tag">{esc(t[8] if cat=="utility" else "Office")}</span><strong>{esc(c["en"])}</strong><small>{esc(c["tr"])}</small></a>'
+  tiles=''.join(tile(c,'utility') for c in rest);office_tiles=''.join(tile(c,'office') for c in office)
   s=(s.replace('</div></section><section class="local-tools-note">',tiles+'</div></section><section class="local-tools-note">',1) if '<section class="local-tools-note">' in s else s.replace('</div></section></main>',tiles+'</div></section></main>',1)).replace('id="match-count">98','id="match-count">125')
+  s=s.replace('<div class="release-grid">','<div class="release-grid">'+office_tiles,1).replace('<button type="button" data-filter="favorites"','<button type="button" data-filter="office" aria-pressed="false">Office</button><button type="button" data-filter="favorites"',1)
   s=s.replace(esc(t[2]),'Local development only. Not a public service.')
   s=re.sub(r'<section class="local-tools-note">.*?</section>','',s,count=1)
   f.write_text(s)
