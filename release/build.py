@@ -40,7 +40,7 @@ def build(out,domain=None,*,publish=False,operator=None,contact=None,full_local=
   s=c['section'];a=c['search'];c['category']='image' if s==4 or (s==0 and ('Image' in a or c['id']=='bmp')) else 'calc' if s==5 or (s==0 and 'Calculator' in a) else 'text' if s in (3,6) or (s==0 and ('Conversion' in a or c['id'] in ('words','base64'))) else 'utility'
  for key,(en,tr,category) in LOCAL.items():cards.append(dict(id=key,en=en,tr=tr,search=tr+" "+en,section=7,category=category))
  for a in ASSETS:shutil.copyfile(ROOT/a,out/a)
- for a in ("local-files.js","tool-experience.js","zip-reader.js","v16-local.js","qr-vendor.js","THIRD-PARTY.txt","batch-image.js","audio-wav.js"):shutil.copyfile(ROOT/"release"/a,out/a)
+ for a in ("local-files.js","tool-experience.js","zip-reader.js","v16-local.js","qr-vendor.js","THIRD-PARTY.txt","batch-image.js","audio-wav.js","favicon.svg"):shutil.copyfile(ROOT/"release"/a,out/a)
  app=(out/'app.js').read_text();legacy={c['id'] for c in cards if c['section']==0}
  start=app.index('const tools=')+len('const tools=');end=app.index(';const t=',start)
  import ast
@@ -77,7 +77,8 @@ def build(out,domain=None,*,publish=False,operator=None,contact=None,full_local=
   for name in sorted([x['id']+'.html' for x in cards]+['index.html','about.html','privacy.html']):ET.SubElement(ET.SubElement(tree,'{'+ns+'}url'),'{'+ns+'}loc').text=domain+'/'+name
   # Preview-only: generated offline as a review file, not advertised in robots.txt.
   ET.ElementTree(tree).write(out/'sitemap-preview.xml',encoding='utf-8',xml_declaration=True)
- enhance(out,cards,domain,publish,operator,contact)
+ heldback=[c for c in p.cards if c['id'] not in {x['id'] for x in cards}]
+ enhance(out,cards,domain,publish,operator,contact,heldback=heldback)
  try:
   from .localize import localize
  except ImportError:
@@ -94,6 +95,9 @@ def build(out,domain=None,*,publish=False,operator=None,contact=None,full_local=
  except ImportError:
   from launch_pages import add_pages
  add_pages(out,domain,publish,operator,contact,full_local)
+ for f in sorted(out.glob('*.html')):
+  s=f.read_text()
+  if 'rel="icon"' not in s and '</head>' in s:f.write_text(s.replace('</head>','<link rel="icon" type="image/svg+xml" href="favicon.svg"><meta name="theme-color" content="#315bd8"></head>',1))
  print(f'{len(cards)} tools; {len(langs)} localized landing pages; {len(p.cards)-len(cards)} tools held back; local server mode={full_local}; ads disabled; publish={publish}')
  return cards
 if __name__=='__main__':

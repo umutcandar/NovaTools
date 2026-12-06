@@ -1333,18 +1333,23 @@
     },
     {
       "path": "release/build.py",
-      "sha256": "f032169b3a7bb066406862584132ccb8faa71faa49820e99d8b63c2202935a3e",
-      "bytes": 11081
+      "sha256": "d87a9ecb1934e1f1011c47cef1ddb3f7cba8346f5f29c3ed4201be924df1330c",
+      "bytes": 11436
     },
     {
       "path": "release/enhance.py",
-      "sha256": "8efc9d4f0558ffc55471d947ec651f46d6e7bc9d55a717db878f8dd0e60c12da",
-      "bytes": 13156
+      "sha256": "2dbb9c8f2dfbeb1551803795dfc0d441204e400c42dcb024e520a8cbe1d5dfbe",
+      "bytes": 13964
+    },
+    {
+      "path": "release/favicon.svg",
+      "sha256": "f44929210905f15409eef5c4eed09138a7fadf881ee57eb2b31aa63255e2b276",
+      "bytes": 216
     },
     {
       "path": "release/full_local.py",
-      "sha256": "fd1b2a1d72ac489a803c5e8ca263abb486acbcfdfe5ac0775c0196c3c1e4bdd1",
-      "bytes": 3757
+      "sha256": "eada6b968908321bcdcdb047ab1d080ebdd7b467902a05e37c03ca925f5a2d8d",
+      "bytes": 4010
     },
     {
       "path": "release/full_preview.py",
@@ -1368,13 +1373,13 @@
     },
     {
       "path": "release/landing.css",
-      "sha256": "27ef54152caf2b283606dd6c03cef471c960078cf9bd45d261ad8335c4198483",
-      "bytes": 4648
+      "sha256": "3552d7bc0753a74cae2890f603bc67d7a0f2d00a4fc5d0fdfb9d887dfd1b4eff",
+      "bytes": 5131
     },
     {
       "path": "release/landing.js",
-      "sha256": "49a486ead5daad46537e5fd0e25159b2df79fc75ca5cdc848bc2dd5d79c1e725",
-      "bytes": 1464
+      "sha256": "4729f2a09b9e151caafdfe80c857a7634f651214c586ebd559c17d1e7241ae8c",
+      "bytes": 1773
     },
     {
       "path": "release/launch_pages.py",
@@ -1418,8 +1423,8 @@
     },
     {
       "path": "release/preflight.py",
-      "sha256": "f6c5c0d808edad3fa3a9f0f6a21a7d2f81cb04c08a447f284698b72fd85341dd",
-      "bytes": 4677
+      "sha256": "dd135cf0c09aeec3bcd9d7dcb87e17af516ede19b9115758c70715180ca067fa",
+      "bytes": 4684
     },
     {
       "path": "release/preview_server.py",
@@ -1553,8 +1558,8 @@
     },
     {
       "path": "server.py",
-      "sha256": "e94839bf125588d94f03917607257a723adac2a834298616551bab483de272ba",
-      "bytes": 9212
+      "sha256": "43bbeb1de1b81b1e5b1d0d316a89df62f2c8fde76abec1e517d1e3641a0b2801",
+      "bytes": 9219
     },
     {
       "path": "sha256.html",
@@ -1658,8 +1663,8 @@
     },
     {
       "path": "tests/test_v18_full_local.py",
-      "sha256": "d9572a11cbc98e975c733f157d2ca4412102c2f9a44f2459855c38ab786a5922",
-      "bytes": 2409
+      "sha256": "3906ab06c3ea39559cdd1e1bc5ec70c970ae9915d4a2c9df9b3316b9bd4d28e0",
+      "bytes": 2672
     },
     {
       "path": "tests/test_v19_live_check.py",
@@ -1683,8 +1688,8 @@
     },
     {
       "path": "tests/test_v20_publish.py",
-      "sha256": "cafef35959f3ec7e62524aa19ed6afdd4aebd69c8deaa38dd4c6ed391495e525",
-      "bytes": 1674
+      "sha256": "37391b17550fcbc7204d047d6c662fcdf7dc699c0fd6479de4157a91705ab084",
+      "bytes": 2079
     },
     {
       "path": "tests/test_v20_static_load.py",

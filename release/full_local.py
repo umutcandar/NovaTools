@@ -21,8 +21,9 @@ def add_local(out,cards,all_cards):
  langs=json.loads((ROOT/'release/i18n.json').read_text());esc=html.escape
  for lang,t in langs.items():
   f=out/('index.html' if lang=='en' else f'index-{lang}.html');s=f.read_text();tiles=''.join(f'<a href="{c["id"]}.html" data-category="utility" data-search="{esc(c["search"],quote=True)}"><span class="category-tag">{esc(t[8])}</span><strong>{esc(c["en"])}</strong><small>{esc(c["tr"])}</small></a>' for c in extra)
-  s=s.replace('</div></section></main>',tiles+'</div></section></main>',1).replace('id="match-count">98','id="match-count">125')
+  s=(s.replace('</div></section><section class="local-tools-note">',tiles+'</div></section><section class="local-tools-note">',1) if '<section class="local-tools-note">' in s else s.replace('</div></section></main>',tiles+'</div></section></main>',1)).replace('id="match-count">98','id="match-count">125')
   s=s.replace(esc(t[2]),'Local development only. Not a public service.')
+  s=re.sub(r'<section class="local-tools-note">.*?</section>','',s,count=1)
   f.write_text(s)
  # Keep original server video-to-WAV capability in full development mode.
  wav=out/'convert-wav.html';source=(ROOT/'convert-wav.html').read_text();script=re.search(r'<script>(.*?)</script>',source,re.S)[1];(out/'local-engine-wav-server.js').write_text(script)

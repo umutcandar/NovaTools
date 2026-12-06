@@ -27,7 +27,7 @@ def audit(root,publish=False):
  check(bool(pages),'No HTML pages')
  for f in sorted(root.rglob('*')):
   if not f.is_file():continue
-  rel=f.relative_to(root).as_posix();check(not f.is_symlink(),f'Symlink {rel}');check(f.suffix in ('.html','.css','.js','.txt','.xml') or rel=='_headers',f'Unexpected artifact {rel}');manifest[rel]={'bytes':f.stat().st_size,'sha256':hashlib.sha256(f.read_bytes()).hexdigest()}
+  rel=f.relative_to(root).as_posix();check(not f.is_symlink(),f'Symlink {rel}');check(f.suffix in ('.html','.css','.js','.txt','.xml','.svg') or rel=='_headers',f'Unexpected artifact {rel}');manifest[rel]={'bytes':f.stat().st_size,'sha256':hashlib.sha256(f.read_bytes()).hexdigest()}
  for f in pages:
   p=Page();p.feed(f.read_text());title=''.join(p.titles).strip();check(bool(title) and title not in titles,f'Duplicate or missing title: {f.name}');titles.add(title)
   check(bool(p.robots),f'Missing robots meta: {f.name}');check(all(p.scripts),f'Inline script: {f.name}');check(not p.inline_handlers,f'Inline event handler: {f.name}');check(all(src and not urlsplit(src).scheme and not urlsplit(src).netloc and not src.startswith('/') for src in p.scripts),f'External script: {f.name}')

@@ -15,4 +15,4 @@ class PublishTests(unittest.TestCase):
    self.assertFalse(p.exists())
  def test_preview(self):
   with tempfile.TemporaryDirectory() as d:
-   p=Path(d)/'preview';build(p);self.assertTrue(audit(p)['ok']);self.assertFalse((p/'ads.txt').exists());self.assertIn('noindex',(p/'contact.html').read_text());self.assertIn('not configured',(p/'contact.html').read_text());self.assertIn('reset-preferences',(p/'privacy.html').read_text())
+   p=Path(d)/'preview';build(p);self.assertTrue(audit(p)['ok']);self.assertFalse((p/'ads.txt').exists());self.assertIn('noindex',(p/'contact.html').read_text());self.assertIn('not configured',(p/'contact.html').read_text());self.assertIn('reset-preferences',(p/'privacy.html').read_text());self.assertTrue((p/'favicon.svg').is_file());self.assertIn('rel="icon"',(p/'index.html').read_text());self.assertIn('rel="icon"',(p/'index-tr.html').read_text());self.assertIn('rel="icon"',(p/'jpeg.html').read_text());self.assertIn('local-tools-note',(p/'index.html').read_text());self.assertIn('PDF to Word',(p/'index.html').read_text());self.assertIn('local-tools-note',(p/'index-tr.html').read_text())

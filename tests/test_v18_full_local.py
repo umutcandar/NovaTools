@@ -19,6 +19,8 @@ class FullLocalTests(unittest.TestCase):
   for lang in ('en','tr','de','fr','es','pt','it','ar','ru','hi'):
    name='index.html' if lang=='en' else 'index-'+lang+'.html'
    with urllib.request.urlopen(self.url+name) as r:self.assertEqual(r.read().count(b'data-category='),125);self.assertIn('noindex',r.headers['X-Robots-Tag'])
+ def test_local_tools_note_removed(self):
+  self.assertNotIn('local-tools-note',(self.root/'index.html').read_text());self.assertNotIn('local-tools-note',(self.root/'index-tr.html').read_text());self.assertIn('rel="icon"',(self.root/'pdf-word.html').read_text())
  def test_localized_pdf(self):
   with urllib.request.urlopen(self.url+'split.fr.html') as r:self.assertIn('Extraire des pages PDF'.encode(),r.read())
   with fitz.open() as doc:

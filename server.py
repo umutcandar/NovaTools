@@ -21,7 +21,7 @@ class Handler(BaseHTTPRequestHandler):
         if not self.local_request(): return self.send_error(403)
         name=urlsplit(self.path).path.lstrip('/') or 'index.html'
         p=self.asset_root/name
-        if '/' in name or '\\' in name or name.startswith('.') or (p.suffix not in {'.html','.css','.js'} and name not in ('robots.txt','THIRD-PARTY.txt')) or not p.is_file() or p.resolve().parent!=self.asset_root: return self.send_error(404)
+        if '/' in name or '\\' in name or name.startswith('.') or (p.suffix not in {'.html','.css','.js','.svg'} and name not in ('robots.txt','THIRD-PARTY.txt')) or not p.is_file() or p.resolve().parent!=self.asset_root: return self.send_error(404)
         data=p.read_bytes(); self.send_response(200); self.send_header('Content-Type',mimetypes.guess_type(name)[0] or 'application/octet-stream'); self.send_header('Content-Length',str(len(data))); self.end_headers(); self.wfile.write(data)
     def do_POST(self):
         u=urlsplit(self.path)
