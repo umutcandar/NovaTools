@@ -918,8 +918,8 @@
     },
     {
       "path": "document-studio-ui.js",
-      "sha256": "f1828da057d639bcf7460a5534a905856deee7d30dd632ef708a865399b89804",
-      "bytes": 43740
+      "sha256": "5e8682727195692d418d8a1393239b596c95cd5753f4dbccbbd2710a6ae5114a",
+      "bytes": 45020
     },
     {
       "path": "document_edit.py",
@@ -1598,8 +1598,8 @@
     },
     {
       "path": "style.css",
-      "sha256": "3f50d7bad622c33f06d977d7f745b0b7aaba8407237618ee19bacdad93a47f07",
-      "bytes": 6379
+      "sha256": "f173542b2afb69a5cf481caf940ba8542129d7d16ad7683855ff51b627398871",
+      "bytes": 7060
     },
     {
       "path": "tests/browser_smoke.py",
@@ -1898,8 +1898,8 @@
     },
     {
       "path": "tests/v32_word_browser.py",
-      "sha256": "4b5307f3b61f3ed6defa85fc5ec14e21048cebc48932adf3e594607916428893",
-      "bytes": 4119
+      "sha256": "3ea75b8f7ffac7ed31aad4431aa6404c2e3f08bfd56b8f939e3ac461ad162517",
+      "bytes": 5242
     },
     {
       "path": "text-to-binary.html",
