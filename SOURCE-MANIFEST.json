@@ -1333,8 +1333,8 @@
     },
     {
       "path": "release/build.py",
-      "sha256": "13e36b8fdf82550d2adf1085f8e5fd29142a6bd4e75d03a77620bfff967b6778",
-      "bytes": 11619
+      "sha256": "d41028f57be2f8c917dbceb78744bc88e5465b5b30703be4a31286e8c7208a40",
+      "bytes": 11988
     },
     {
       "path": "release/enhance.py",
@@ -1373,13 +1373,13 @@
     },
     {
       "path": "release/landing.css",
-      "sha256": "94281f96c6fa3c7a7f702a93fdf63381ddc4eb19b60454787f7a4c714192cffa",
-      "bytes": 5190
+      "sha256": "771de1527eff653f06979789d0302f77fe041ad562570615d764d56be5341d89",
+      "bytes": 6470
     },
     {
       "path": "release/landing.js",
-      "sha256": "a7298a89f72d8ae04e57170a9b4763ab45cb79f6b9dbfa8eea34ea4a81d3005d",
-      "bytes": 2375
+      "sha256": "97ac42456313bd03ca410736277acb7b6f4f7712b4f30f932bc789b969754574",
+      "bytes": 4069
     },
     {
       "path": "release/launch_pages.py",
@@ -1448,13 +1448,13 @@
     },
     {
       "path": "release/tool-experience.js",
-      "sha256": "6934e22afeb09d037bcaa3a7f257396f7216752bac9166676606113f80444d49",
-      "bytes": 1580
+      "sha256": "edbbefb7ee01ba57811df259ee929ce74ff7685af06c5340ce0ab42205c9d937",
+      "bytes": 3344
     },
     {
       "path": "release/ui.tsv",
-      "sha256": "e8bda5fb96f201418aab06cb392c48837fc2c5ef846c4f7e8d42901820dd6d35",
-      "bytes": 24436
+      "sha256": "8c3c0857519700504400fb2d71fc573c3f63a1b8dcd7fb0f80520aa0b7f0a38a",
+      "bytes": 24776
     },
     {
       "path": "release/v16-local.js",
@@ -1688,8 +1688,8 @@
     },
     {
       "path": "tests/test_v20_publish.py",
-      "sha256": "fba8aaa16926bb241092682e628c64cf8355494962ca9b4459d3e2c1fdbdec88",
-      "bytes": 2472
+      "sha256": "abdb6b26443f267ad4123c38bb5814ddf0395ab7290595be91fc012e03730500",
+      "bytes": 2763
     },
     {
       "path": "tests/test_v20_static_load.py",
@@ -1793,8 +1793,8 @@
     },
     {
       "path": "tests/v14_release.py",
-      "sha256": "b9f16423a11723334e962cbc272533ea7a5fb19510f74553b8339991099fae3e",
-      "bytes": 7483
+      "sha256": "df867d6de42108b18319e0ee38e432912729a2b69c1e13181024d10cb79d5777",
+      "bytes": 8211
     },
     {
       "path": "tests/v15-zip.cjs",
