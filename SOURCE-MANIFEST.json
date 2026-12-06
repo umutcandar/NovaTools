@@ -1853,18 +1853,18 @@
     },
     {
       "path": "tests/v23_studio_browser.py",
-      "sha256": "c706dc5a5c5a2caa4d7d678f5aa0cc1ad0513c3df477cce21f6ef9b3882f69c0",
-      "bytes": 3579
+      "sha256": "4ebb4fade57bf3c37015d31245a5385db5fefcf59e22f5b3934047dcc10237e6",
+      "bytes": 3589
     },
     {
       "path": "tests/v24_pro_browser.py",
-      "sha256": "e85da4ec5d0608a424f2a2910cf9aa8887f686ff42aaa4b1a9e40c3c581fdc02",
-      "bytes": 4898
+      "sha256": "01f822192ca973d857a4e626e0dfd614403b32f02f8ea3bb994a91745eec9a26",
+      "bytes": 4908
     },
     {
       "path": "tests/v25_finish_browser.py",
-      "sha256": "45171ea90448124c249ccdc73015d5f7357554b22b4a0788447e6e9ce9df9994",
-      "bytes": 3869
+      "sha256": "f3e926558c96979455051931658948533467f0fb6fc71989a3f250ee6464c70c",
+      "bytes": 3874
     },
     {
       "path": "tests/v26_edit_browser.py",

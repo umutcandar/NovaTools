@@ -35,7 +35,7 @@ def main():
       panel.locator('input[type=file]').set_input_files(files)
      else:panel.locator('input[type=file]').set_input_files({'name':'sample.pdf','mimeType':'application/pdf','buffer':data})
      if action=='split-groups':panel.locator('input[type=text]').fill('3,1;2')
-     panel.locator('button').click();panel.locator('a').wait_for(state='visible',timeout=60000)
+     panel.locator('.studio-run').click();panel.locator('a').wait_for(state='visible',timeout=60000)
      with p.expect_download() as dl:panel.locator('a').click()
      path=dl.value.path()
      if action=='word-facsimile':assert len(Document(path).inline_shapes)==3

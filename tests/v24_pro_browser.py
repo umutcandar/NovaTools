@@ -32,14 +32,14 @@ def main():
     with p.expect_download() as dl:panel.locator('a').click()
     with fitz.open(dl.value.path()) as d:assert [x.get_text().strip() for x in d]==['Page 3','Page 1']
     panel.get_by_role('button',name='Aşağı taşı').first.click();assert panel.locator('a').is_hidden();assert p.evaluate('document.documentElement.scrollWidth<=innerWidth');assert not errs,errs;print('PASS visual organizer drag, remove, download, arrow and stale result',flush=True);p.close()
-    p,errs=openpage('pdf-watermark.tr.html');panel=p.locator('[data-document-studio]');panel.locator('input[type=file]').set_input_files(pdf_file());panel.locator('input[type=text]').fill('2');panel.locator('textarea').fill('Türkçe açıklama');panel.locator('button').click();panel.locator('a').wait_for(state='visible',timeout=20000)
+    p,errs=openpage('pdf-watermark.tr.html');panel=p.locator('[data-document-studio]');panel.locator('input[type=file]').set_input_files(pdf_file());panel.locator('input[type=text]').fill('2');panel.locator('textarea').fill('Türkçe açıklama');panel.locator('.studio-run').click();panel.locator('a').wait_for(state='visible',timeout=20000)
     with p.expect_download() as dl:panel.locator('a').click()
     with fitz.open(dl.value.path()) as d:assert 'Türkçe açıklama' in d[1].get_text();assert 'açıklama' not in d[0].get_text()
     assert not errs,errs;print('PASS Turkish UTF-8 annotation download',flush=True);p.close()
     p,errs=openpage('convert-office.html');panel=p.locator('[data-document-studio]');panel.locator('select').first.select_option('office-batch');files=[]
     for i in range(2):
      doc=Document();doc.add_paragraph(f'Batch UI {i}');buf=io.BytesIO();doc.save(buf);files.append({'name':f'Türkçe{i}.docx','mimeType':'application/vnd.openxmlformats-officedocument.wordprocessingml.document','buffer':buf.getvalue()})
-    panel.locator('input[type=file]').set_input_files(files);panel.locator('button').click();panel.locator('a').wait_for(state='visible',timeout=60000)
+    panel.locator('input[type=file]').set_input_files(files);panel.locator('.studio-run').click();panel.locator('a').wait_for(state='visible',timeout=60000)
     with p.expect_download() as dl:panel.locator('a').click()
     with zipfile.ZipFile(dl.value.path()) as z:
      assert len(z.namelist())==2
