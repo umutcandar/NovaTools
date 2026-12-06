@@ -31,6 +31,8 @@ def main():
      assert pg.locator('#tool-language').input_value()==name
      assert pg.evaluate('document.documentElement.lang')==lang,(key,lang)
      assert pg.evaluate('document.documentElement.scrollWidth<=innerWidth'),(key,lang)
+     if lang=='en':assert not pg.locator('.tool-guide p[lang="tr"]').first.is_visible()
+     if lang=='tr':assert not pg.locator('.tool-guide p[lang="en"]').first.is_visible()
      assert pg.evaluate('document.documentElement.dir')==('rtl' if lang=='ar' else 'ltr') if lang!='en' else True
      if key=='average':
       for i,v in enumerate(('2','4','9')):pg.locator('#n'+str(i)).fill(v)

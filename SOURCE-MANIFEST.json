@@ -1338,8 +1338,8 @@
     },
     {
       "path": "release/enhance.py",
-      "sha256": "2dbb9c8f2dfbeb1551803795dfc0d441204e400c42dcb024e520a8cbe1d5dfbe",
-      "bytes": 13964
+      "sha256": "d47a9a231b05c4410c0f8cc8c134cee5904e1c221528401095914b1b3fc21eae",
+      "bytes": 14031
     },
     {
       "path": "release/favicon.svg",
@@ -1373,13 +1373,13 @@
     },
     {
       "path": "release/landing.css",
-      "sha256": "3552d7bc0753a74cae2890f603bc67d7a0f2d00a4fc5d0fdfb9d887dfd1b4eff",
-      "bytes": 5131
+      "sha256": "94281f96c6fa3c7a7f702a93fdf63381ddc4eb19b60454787f7a4c714192cffa",
+      "bytes": 5190
     },
     {
       "path": "release/landing.js",
-      "sha256": "4729f2a09b9e151caafdfe80c857a7634f651214c586ebd559c17d1e7241ae8c",
-      "bytes": 1773
+      "sha256": "a7298a89f72d8ae04e57170a9b4763ab45cb79f6b9dbfa8eea34ea4a81d3005d",
+      "bytes": 2375
     },
     {
       "path": "release/launch_pages.py",
@@ -1398,8 +1398,8 @@
     },
     {
       "path": "release/locale-ui.js",
-      "sha256": "a4a0e3a62b65d4441af198324589b18711d04fb0864d4776805548f14a2dcbe2",
-      "bytes": 1539
+      "sha256": "07fd226775e6c15fb81688255bd3506c04e3f0ead1440dd29df84c5f30c4d78a",
+      "bytes": 2366
     },
     {
       "path": "release/localize.py",
@@ -1453,8 +1453,8 @@
     },
     {
       "path": "release/ui.tsv",
-      "sha256": "992706f7083e5a514aec7b1f6605ab56de2215105035c9e9df7d80e568225a7a",
-      "bytes": 24115
+      "sha256": "e8bda5fb96f201418aab06cb392c48837fc2c5ef846c4f7e8d42901820dd6d35",
+      "bytes": 24436
     },
     {
       "path": "release/v16-local.js",
@@ -1688,8 +1688,8 @@
     },
     {
       "path": "tests/test_v20_publish.py",
-      "sha256": "37391b17550fcbc7204d047d6c662fcdf7dc699c0fd6479de4157a91705ab084",
-      "bytes": 2079
+      "sha256": "e2e93df9d6a7609d744d848492e547f8824c7ccd2b63695b67f09679d375b140",
+      "bytes": 2364
     },
     {
       "path": "tests/test_v20_static_load.py",
@@ -1823,8 +1823,8 @@
     },
     {
       "path": "tests/v18_locale.py",
-      "sha256": "463001ff460269d49aba977f24bf067a4aad60099f1e7f7dbdb2048369613785",
-      "bytes": 3375
+      "sha256": "95ff4442083cada22056feed3cca81217199999771761e6ea7d2dbf6edd16747",
+      "bytes": 3551
     },
     {
       "path": "tests/v19_locale_policy.py",
