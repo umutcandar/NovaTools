@@ -1793,8 +1793,8 @@
     },
     {
       "path": "tests/v14_release.py",
-      "sha256": "df867d6de42108b18319e0ee38e432912729a2b69c1e13181024d10cb79d5777",
-      "bytes": 8211
+      "sha256": "43908701dc648f6d2cefba11573a8ef719d645b72b835592f66321c81682ff9f",
+      "bytes": 8314
     },
     {
       "path": "tests/v15-zip.cjs",
