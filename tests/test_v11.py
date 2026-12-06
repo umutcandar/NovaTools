@@ -102,6 +102,9 @@ class V11(unittest.TestCase):
     parser=Links();parser.feed(path.read_text());
     for link in parser.links:self.assertTrue((root/link).is_file(),f'{path.name}: {link}')
     with urllib.request.urlopen(self.url+'/'+path.name) as r:self.assertEqual(r.status,200);self.assertEqual(r.headers['X-Content-Type-Options'],'nosniff')
+ def test_root_local_files_copy(self):
+  root=Path(__file__).resolve().parents[1]
+  self.assertEqual((root/'local-files.js').read_bytes(),(root/'release'/'local-files.js').read_bytes())
  def test_output_no_cache(self):
   _,h=self.post('pdf-number',self.pdf);self.assertEqual(h['Cache-Control'],'no-store')
  def test_rotated_pdf(self):

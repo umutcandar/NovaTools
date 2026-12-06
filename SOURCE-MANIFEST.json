@@ -8,8 +8,8 @@
     },
     {
       "path": ".github/workflows/qa.yml",
-      "sha256": "7542d5c049b29e2f65ed06586e24295cbadb9ce6df20f9ea6ee8670f6a35f0d7",
-      "bytes": 2483
+      "sha256": "905c3f52825cc16a8c321625c0a40b9faa9d9ace18eef963430f6511d2c10637",
+      "bytes": 2530
     },
     {
       "path": ".gitignore",
@@ -1003,8 +1003,8 @@
     },
     {
       "path": "heif_engine.py",
-      "sha256": "fc8fa4a06a5b8ee253f6797e559a8b41770d6bc747ceb7e5190071bff5ceee41",
-      "bytes": 2214
+      "sha256": "afa32fa3951a9cdecf1347e658666d415a57a85d2555c4b64650702261fa2156",
+      "bytes": 2475
     },
     {
       "path": "hexdecode.html",
@@ -1140,6 +1140,11 @@
       "path": "liters-gallons.html",
       "sha256": "0e848dfbbcf4b78415169a9815bc90199f935080791a057c78a24d290a04d67a",
       "bytes": 1359
+    },
+    {
+      "path": "local-files.js",
+      "sha256": "a0fa4dcfb56335cd41298488e76a232ac40b10efb11ab4fc19c138e22d7f74ab",
+      "bytes": 6321
     },
     {
       "path": "markdown-escape.html",
@@ -1638,8 +1643,8 @@
     },
     {
       "path": "tests/test_v11.py",
-      "sha256": "c9e94fa361c0be0cca152eb5d1f3840b3fd1f6336cf8c19802ef313f247c2a9f",
-      "bytes": 7226
+      "sha256": "6ccb36337d09a5842e20ae9889ab34ee1406ff81aac2ecc7defd55fc42f53a15",
+      "bytes": 7412
     },
     {
       "path": "tests/test_v17_pdf.py",
