@@ -9,14 +9,14 @@ from urllib.parse import urlsplit
 
 def main():
  with tempfile.TemporaryDirectory() as d:
-  root=Path(d)/'preview';cards=build(root);assert len(cards)==98
+  root=Path(d)/'preview';cards=build(root);assert len(cards)==124
   assert all('How to use' in (root/(c['id']+'.html')).read_text() for c in cards)
-  assert len({re.search(r'<meta name="description" content="([^"]+)"', (root/(c['id']+'.html')).read_text())[1] for c in cards})==98
+  assert len({re.search(r'<meta name="description" content="([^"]+)"', (root/(c['id']+'.html')).read_text())[1] for c in cards})==124
   for domain,operator,contact in [(None,'Test','test@example.org'),('https://example.invalid','Test','test@example.org'),('https://example.org',None,'test@example.org'),('https://example.org','Test','invalid')]:
    try:build(Path(d)/'reject',domain,publish=True,operator=operator,contact=contact)
    except ValueError:pass
    else:raise AssertionError('Publication without complete settings')
-  release=Path(d)/'publication';build(release,'https://example.org',publish=True,operator='TEST ONLY',contact='test@example.org');assert (release/'sitemap.xml').is_file() and not (release/'sitemap-preview.xml').exists();assert 'Allow: /' in (release/'robots.txt').read_text();assert 'noindex' in (release/'index-de.html').read_text();assert 'index,follow' in (release/'index-tr.html').read_text();assert 'noindex' not in (release/'_headers').read_text();assert 'TEST ONLY' in (release/'privacy.html').read_text();print('PASS 98 guides and descriptions; 4 blocked incomplete configurations; production build',flush=True)
+  release=Path(d)/'publication';build(release,'https://example.org',publish=True,operator='TEST ONLY',contact='test@example.org');assert (release/'sitemap.xml').is_file() and not (release/'sitemap-preview.xml').exists();assert 'Allow: /' in (release/'robots.txt').read_text();assert 'noindex' in (release/'index-de.html').read_text();assert 'index,follow' in (release/'index-tr.html').read_text();assert 'noindex' not in (release/'_headers').read_text();assert 'TEST ONLY' in (release/'privacy.html').read_text();print('PASS 124 guides and descriptions; 4 blocked incomplete configurations; production build',flush=True)
   with sync_playwright() as p:
    b=p.chromium.launch(**({'executable_path':os.environ['NOVA_CHROMIUM']} if os.environ.get('NOVA_CHROMIUM') else {}));pg=b.new_page(accept_downloads=True,viewport={'width':390,'height':844});errors=[];pg.on('pageerror',lambda e:errors.append(str(e)))
    def fixture(name,data,mime='application/octet-stream'):return {'name':name,'mimeType':mime,'buffer':data}

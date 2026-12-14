@@ -17,5 +17,14 @@
 .recent-chip{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;text-decoration:none;color:var(--ink);background:var(--paper)}
 .recent-chip:hover{border-color:#315bd8}
 .filter-count{opacity:.65;font-size:12px;margin-inline-start:2px}
+.directory-empty {
+  padding: clamp(16px, 4vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.directory-empty p { margin: 0 0 12px; }
+.directory-empty button { min-height: 44px; }
 .copy-button{display:block;margin:6px 0 10px;padding:6px 12px;font-size:13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .copy-button:hover{border-color:var(--accent)}

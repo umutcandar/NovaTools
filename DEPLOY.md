@@ -45,3 +45,13 @@ V31 Word conversion uses local LibreOffice and font families installed on the ho
 
 ## V32
 See V32.md for the development-only Word/PDF tools, batch conversions and PDF/A candidate. Do not publish the document server.
+
+## Connected ChatGPT Sites staging (125 tools)
+
+The connected build adds Office to PDF to the 124 browser tools and exposes the advanced conversion panels. Its Worker serves the frontend, proxies same-origin conversion requests, and keeps the backend token in a server-side binding. It serves all pages with noindex. The independent static release still uses `render-build.sh`.
+
+1. On a Linux Docker host, build the dedicated worker image with `docker build -f sandbox/connected.Dockerfile -t nova-connected:staging .`. Verify the exact image and native dependencies with synthetic files before accepting any uploads. Use its immutable `sha256:` image ID.
+2. Set `NOVA_CONVERSION_IMAGE` and a randomly generated URL-safe `NOVA_CONVERSION_TOKEN` in the gateway environment. Run `python3 sandbox/connected_gateway.py`. The gateway listens on port 8766 on loopback and requires the token for conversions. Terminate HTTPS at a reverse proxy on the same host, bound to the staging hostname. Set request size, timeout, rate limits, and access controls at the proxy. Run per-job isolation checks on the Docker host before connecting the Site.
+3. For a registered Site, run `python3 -m release.sites_build --out dist --hosting-manifest .openai/hosting.json` from the source checkout. The manifest must be for a Worker Site. Set the HTTPS gateway origin in `NOVA_CONVERSION_ORIGIN` and the same token in the Site's server environment. Keep the Site private during staging and test with synthetic files. Only the Worker bundle is published to Sites. The conversion engines stay on the Docker host.
+
+The generated bundle without a registered manifest is usable for local checks. It is not a deployment archive. Before hosting the engines, complete the applicable release and dependency licensing reviews in this file and `LICENSE-REVIEW.md`.

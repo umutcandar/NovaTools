@@ -98,9 +98,15 @@ def localize(out,cards,domain=None,publish=False,full_local=False):
    if lang not in ('en','tr'):body=re.sub(r'<small>.*?</small>',lambda _:f'<small lang="en">{esc(titles[ident]["en"])}</small>',body,count=1)
    return f'<a href="{path(ident,lang)}"'+body+'</a>'
   s=re.sub(r'<a href="([a-z0-9-]+)\.html(?:\?lang=(?:en|tr))?"( data-category=.*?</strong>.*?</small>)</a>',tile,s)
+  s=re.sub(
+   r'(<a class="quick-chip" href="([a-z0-9-]+)\.html"><span aria-hidden="true">[^<]+</span>)[^<]+</a>',
+   lambda m: m[1]+esc(titles[m[2]][lang])+'</a>',
+   s,
+  )
   s=s.replace('<p class="privacy-note">'+esc(langs[lang][-1])+'</p>', '<p class="privacy-note">'+esc(ui['Detailed instructions and some messages remain in English or Turkish.'].get(lang,'Detailed instructions and some messages remain in English or Turkish.'))+'</p>')
   if full_local:s=s.replace('Local development only. Not a public service.',esc(ui['Local development only. Not a public service.'].get(lang,'Local development only. Not a public service.')))
   s=s.replace('>Language</label>','>'+esc(ui['Language'].get(lang,'Language'))+'</label>')
+  s=s.replace('>Reset search and filters</button>', '>'+esc(translate('Reset search and filters',lang))+'</button>')
   s=patch_links(s,lang)
   s=s.replace('</head>',scripts+'</head>',1);f.write_text(s)
  # Policy content is shared through language-specific query links, avoiding duplicate indexable pages.

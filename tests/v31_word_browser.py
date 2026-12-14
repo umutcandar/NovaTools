@@ -24,7 +24,7 @@ def main():
     b=pw.chromium.launch(**({'executable_path':os.environ['NOVA_CHROMIUM']} if os.environ.get('NOVA_CHROMIUM') else {}))
     for page,action,filename,source in [('pdf-word.tr.html','word-positioned','original.pdf',positioned_fixture()),('convert-office.tr.html','word-pdf','document.docx',rich_word()),('convert-office.tr.html','word-pdf-report','document.docx',rich_word())]:
      p=b.new_page(accept_downloads=True,viewport={'width':390,'height':844});errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.expose_function('novaLocalPost',post);p.evaluate("""()=>{window.fetch=async(path,opts)=>{const r=await window.novaLocalPost(path,opts.headers,Array.from(new Uint8Array(await opts.body.arrayBuffer())));return new Response(new Uint8Array(r.body),{status:r.status,headers:{'Content-Type':r.mime||'application/octet-stream','Content-Disposition':r.disposition||''}})}}""");mount(p,root,page);panel=p.locator('[data-document-studio]');panel.locator('select').first.select_option(action)
-     assert p.locator('input[type=file]').count()==1
+     assert panel.locator('input[type=file]').count()==1
      if action.startswith('word-pdf'):assert panel.locator('select').last.input_value()=='print'
      panel.locator('input[type=file]').set_input_files({'name':filename,'mimeType':'application/octet-stream','buffer':source});panel.get_by_role('button',name='Gelişmiş işlemi başlat').click();panel.locator('a.download').wait_for(state='visible',timeout=60000)
      with p.expect_download() as dl:panel.locator('a.download').click()

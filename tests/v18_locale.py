@@ -11,7 +11,7 @@ from preflight import audit
 
 def main():
  with tempfile.TemporaryDirectory() as d:
-  root=Path(d)/'site';cards=build(root);r=audit(root);assert r['ok'],r['errors'];assert r['html_pages']==994
+  root=Path(d)/'site';cards=build(root);r=audit(root);assert r['ok'],r['errors'];assert r['html_pages']==1254
   titles=read_table('titles.tsv',EXTRA);ui=read_table('ui.tsv',LANGS[1:]);n=0
   for c in cards:
    for lang in LANGS:
@@ -22,7 +22,7 @@ def main():
      assert f'<html lang="{lang}"' in s and escape(title) in s and 'noindex,nofollow' in s,(name,title)
      assert f'href="index-{lang}.html"' in s
     n+=1
-  print('PASS',n,'tool locale pages and same-tool selectors; 994 HTML audit',flush=True)
+  print('PASS',n,'tool locale pages and same-tool selectors; 1254 HTML audit',flush=True)
   with sync_playwright() as p:
    b=p.chromium.launch(**({'executable_path':os.environ['NOVA_CHROMIUM']} if os.environ.get('NOVA_CHROMIUM') else {}))
    for lang in LANGS:

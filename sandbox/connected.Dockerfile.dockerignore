@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!server.py
+!advanced_engine.py
+!document_*.py
+!extra_engine.py
+!heif_engine.py
+!media_engine.py
+!office_engine.py
+!office_guard.py
+!pdf_local.py
+!studio_worker.py
+!worker_guard.py
+!sandbox/
+!sandbox/connected_job.py

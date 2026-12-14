@@ -4,7 +4,7 @@ NovaTools is a multilingual web utility project under development.
 
 ## Current verified local milestone: V32
 
-- 125-tool catalog; 98 browser-only tools in the static preview and 27 tools held back for local mode. See `V21.md`–`V32.md` for the milestone history.
+- 125-tool catalog; 124 browser-only tools in the static preview and Office to PDF available in full local mode. See `V21.md`–`V32.md` for the milestone history.
 - V31/V32 add PDF/Word conversion quality improvements (editable reconstruction, positioned text, batch conversion, PDF/A-2b candidate export) in the development-only document studio. See `V32.md`.
 - Ten UI languages, with detailed translations still incomplete.
 - Advanced PDF, Office, media and OCR engines are local-development only.
@@ -18,7 +18,7 @@ The public hosting target is the generated static `public/` directory, never the
 
 ## Local preview
 
-- Static preview (98 tools, noindex): `bash ONIZLEME-BASLAT.command`
+- Static preview (124 tools, noindex): `bash ONIZLEME-BASLAT.command`
 - Full local preview (125 tools, localhost only): `bash TAM-ONIZLEME.command` — requires the local conversion engines (LibreOffice, FFmpeg, Tesseract and, for HEIC, libheif utilities including an HEVC decoder such as `libheif-plugin-libde265` on Ubuntu). Do not publish this mode.
 - Render preview build: `bash render-build.sh` generates the static `public/` directory and runs the offline preflight audit.
 

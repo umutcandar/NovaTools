@@ -20,7 +20,7 @@ class Page(HTMLParser):
   if t=='title':self.title=False
  def handle_data(self,s):
   if self.title:self.titles.append(s)
-def audit(root,publish=False):
+def audit(root,publish=False,*,connected=False):
  root=Path(root).resolve();errors=[];indexable=set();titles=set();pages=list(root.glob('*.html'));manifest={}
  def check(ok,msg):
   if not ok:errors.append(msg)
@@ -42,7 +42,8 @@ def audit(root,publish=False):
  robots=(root/'robots.txt').read_text();headers=(root/'_headers').read_text()
  csp=next((line.split(': ',1)[1] for line in headers.splitlines() if line.strip().startswith('Content-Security-Policy: ')),'')
  directives={x.strip().split()[0]:x.strip().split()[1:] for x in csp.split(';') if x.strip()}
- check(all(directives.get(k)==v for k,v in {'default-src':["'self'"],'script-src':["'self'"],'connect-src':["'none'"],'object-src':["'none'"],'base-uri':["'none'"],'frame-ancestors':["'none'"],'form-action':["'none'"]}.items()),'Offline CSP missing or loosened')
+ check(not (connected and publish),'The connected preview must stay noindex')
+ check(all(directives.get(k)==v for k,v in {'default-src':["'self'"],'script-src':["'self'","'wasm-unsafe-eval'"],'connect-src':["'self'" if connected else "'none'"],'object-src':["'none'"],'base-uri':["'none'"],'frame-ancestors':["'none'"],'form-action':["'none'"]}.items()),'Release CSP missing or loosened')
  if publish:
   check('Disallow: /' not in robots and 'Sitemap: https://' in robots,'Invalid public robots')
   sm=root/'sitemap.xml';check(sm.is_file(),'Missing sitemap')

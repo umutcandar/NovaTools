@@ -2,10 +2,22 @@
 from pathlib import Path
 import html, re, json
 import xml.etree.ElementTree as ET
+try:
+ from .pdf_pages import PDF_TOOLS,pdf_page
+ from .conversion_pages import CONVERSION_TOOLS,conversion_page
+except ImportError:
+ from pdf_pages import PDF_TOOLS,pdf_page
+ from conversion_pages import CONVERSION_TOOLS,conversion_page
 ROOT=Path(__file__).resolve().parents[1]
-LOCAL={'convert-wav':('Audio to WAV','Sesi WAV biçimine dönüştür','utility'), 'qr':('Wi-Fi QR code','Wi-Fi QR kodu','utility'), 'txtpdf':('Text to PDF (image-based)','Metinden PDF (görsel tabanlı)','utility'), 'jpgpdf':('JPG to PDF','JPG → PDF','image'), 'zip-create':('Create ZIP from one file','Tek dosyadan ZIP oluştur','utility'), 'zip-many':('Create ZIP from multiple files','Çoklu dosyadan ZIP oluştur','utility'), 'zip-list':('List ZIP contents','ZIP içeriğini listele','utility'), 'zip-extract':('Extract single-file ZIP','Tek dosyalı ZIP aç','utility'), 'unzip-many':('Extract ZIP files','ZIP dosyalarını aç','utility')}
+LOCAL={'convert-wav':('Audio to WAV','Sesi WAV biçimine dönüştür','utility'), 'qr':('Wi-Fi QR code','Wi-Fi QR kodu','utility'), 'txtpdf':('Text to PDF (image-based)','Metinden PDF (görsel tabanlı)','utility'), 'jpgpdf':('JPG to PDF','JPG → PDF','image'), 'zip-create':('Create ZIP from one file','Tek dosyadan ZIP oluştur','utility'), 'zip-many':('Create ZIP from multiple files','Çoklu dosyadan ZIP oluştur','utility'), 'zip-list':('List ZIP contents','ZIP içeriğini listele','utility'), 'zip-extract':('Extract single-file ZIP','Tek dosyalı ZIP aç','utility'), 'unzip-many':('Extract ZIP files','ZIP dosyalarını aç','utility'), **PDF_TOOLS}
 def e(s): return html.escape(str(s),quote=True)
+LOCAL.update(CONVERSION_TOOLS)
+
 def local_page(key):
+ if key in PDF_TOOLS:
+  return pdf_page(key)
+ if key in CONVERSION_TOOLS:
+  return conversion_page(key)
  title,tr,cat=LOCAL[key];
  if key=='convert-wav':
   return f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} | NovaTools</title><meta name="description" content="Audio to WAV locally."><link rel="stylesheet" href="style.css"></head><body><header><b><a href="index.html">NovaTools</a></b><a href="index.html">All tools / Tüm araçlar</a></header><main class="tool-shell"><section class="tool-panel"><h1>{e(title)}</h1><p lang="tr">{e(tr)}</p><form id="wav-form"><label class="dropzone" for="wav-file">Choose audio / Ses dosyası seç<input id="wav-file" type="file" accept="audio/*,.mp3,.m4a,.wav,.flac,.ogg,.aac"></label><button id="wav-run" type="submit" disabled>Convert / Dönüştür</button></form><p id="wav-status" role="status" aria-live="polite"></p><a id="wav-download" class="download-btn" hidden>Download / İndir</a></section></main><footer><a href="privacy.html">Privacy / Gizlilik</a></footer><script src="audio-wav.js" defer></script><script src="v12-theme.js" defer></script></body></html>'
@@ -39,7 +51,7 @@ def enhance(out,cards,domain,publish=False,operator=None,contact=None,heldback=(
   s=s.replace('</body>','<script src="tool-experience.js" defer></script></body>',1)
   if heldback:
    names=''.join(f'<li>{e(c["en"])}<small lang="tr">{e(c["tr"])}</small></li>' for c in heldback)
-   s=s.replace('</main>',f'<section class="local-tools-note"><h2>Local server tools / Yerel sunucu araçları</h2><p lang="en">{len(heldback)} tools run only in the full local preview, where the conversion server runs on your own computer — including PDF to Word. They are intentionally excluded from this static preview.</p><p lang="tr">{len(heldback)} araç yalnızca tam yerel önizlemede çalışır; dönüştürme sunucusu kendi bilgisayarınızda çalışır — PDF → Word dahil. Bu statik önizlemeye bilerek dahil edilmezler.</p><details><summary><span lang="en">Show all {len(heldback)} local tools</span><span lang="tr">{len(heldback)} yerel aracın tümünü göster</span></summary><ul>{names}</ul></details></section></main>',1)
+   s=s.replace('</main>',f'<section class="local-tools-note"><h2>Local server tools / Yerel sunucu araçları</h2><p lang="en">{len(heldback)} tools run only in the full local preview, where the conversion server runs on your own computer — including Office to PDF. They are intentionally excluded from this static preview.</p><p lang="tr">{len(heldback)} araç yalnızca tam yerel önizlemede çalışır; dönüştürme sunucusu kendi bilgisayarınızda çalışır — Office → PDF dahil. Bu statik önizlemeye bilerek dahil edilmezler.</p><details><summary><span lang="en">Show all {len(heldback)} local tools</span><span lang="tr">{len(heldback)} yerel aracın tümünü göster</span></summary><ul>{names}</ul></details></section></main>',1)
   f.write_text(s)
  # Add indexability only for explicitly authorized domain build. Other-language landing previews remain noindex until translation QA.
  if publish:

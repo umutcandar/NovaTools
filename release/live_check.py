@@ -29,7 +29,7 @@ def check(origin,publish=False,*,transport=None):
         results.append({'check':name,'ok':bool(condition)});print(('PASS' if condition else 'FAIL'),name,flush=True)
     def page(path):
         raw,h=get(path);p=Page();p.feed(raw.decode('utf-8'));return p,h
-    p,h=page('index.html');verify('98 tool links',len(p.links)==98 and len(set(p.links))==98 and all(re.fullmatch(r'[a-z0-9-]+\.html',x or '') for x in p.links))
+    p,h=page('index.html');verify('124 tool links',len(p.links)==124 and len(set(p.links))==124 and all(re.fullmatch(r'[a-z0-9-]+\.html',x or '') for x in p.links))
     verify('CSP scripts same-origin and outbound requests disabled',"script-src 'self'" in h.get('Content-Security-Policy','') and "connect-src 'none'" in h.get('Content-Security-Policy',''))
     for k,v in [('X-Content-Type-Options','nosniff'),('X-Frame-Options','DENY'),('Referrer-Policy','no-referrer')]:verify(k,h.get(k,'').lower()==v.lower())
     verify('No inline homepage scripts',bool(p.sources) and all(p.sources))

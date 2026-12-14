@@ -114,7 +114,7 @@ convert-ogg|OGG-Konverter|Convertisseur OGG|Convertidor OGG|Conversor OGG|Conver
 convert-wav|WAV-Konverter|Convertisseur WAV|Convertidor WAV|Conversor WAV|Convertitore WAV|محول WAV|Конвертер WAV|WAV कन्वर्टर
 convert-webm|WebM-Konverter|Convertisseur WebM|Convertidor WebM|Conversor WebM|Convertitore WebM|محول WebM|Конвертер WebM|WebM कन्वर्टर
 ocr|Bild-OCR|OCR d’image|OCR de imagen|OCR de imagem|OCR immagine|استخراج النص من صورة|OCR изображения|चित्र OCR
-pdf-text-server|PDF in Text (Server)|PDF en texte (serveur)|PDF a texto (servidor)|PDF para texto (servidor)|PDF in testo (server)|PDF إلى نص (خادم)|PDF в текст (сервер)|PDF से टेक्स्ट (सर्वर)
+pdf-text-server|PDF seitenweise in Text|PDF en texte par page|PDF a texto por página|PDF para texto por página|PDF in testo per pagina|تحويل PDF إلى نص حسب الصفحة|PDF в текст по страницам|PDF से पृष्ठवार टेक्स्ट
 pdf-word|PDF in Word|PDF en Word|PDF a Word|PDF para Word|PDF in Word|PDF إلى Word|PDF в Word|PDF से Word
 pdf-excel|PDF-Tabellen in Excel|Tableaux PDF en Excel|Tablas PDF a Excel|Tabelas PDF para Excel|Tabelle PDF in Excel|جداول PDF إلى Excel|Таблицы PDF в Excel|PDF टेबल से Excel
 pdf-encrypt|PDF mit Passwort schützen|Protéger PDF par mot de passe|Proteger PDF con contraseña|Proteger PDF com senha|Proteggere PDF con password|حماية PDF بكلمة مرور|Защитить PDF паролем|PDF पासवर्ड से सुरक्षित करें
@@ -123,4 +123,4 @@ pdf-watermark|PDF-Wasserzeichen hinzufügen|Ajouter un filigrane PDF|Añadir mar
 pdf-number|PDF-Seitennummern hinzufügen|Numéroter les pages PDF|Numerar páginas PDF|Numerar páginas PDF|Numerare pagine PDF|ترقيم صفحات PDF|Нумерация страниц PDF|PDF पृष्ठ संख्या जोड़ें
 pdf-metadata|PDF-Metadaten löschen|Effacer les métadonnées PDF|Borrar metadatos PDF|Apagar metadados PDF|Rimuovere metadati PDF|مسح بيانات PDF الوصفية|Удалить метаданные PDF|PDF मेटाडेटा हटाएँ
 pdf-images|PDF-Bilder extrahieren|Extraire les images PDF|Extraer imágenes PDF|Extrair imagens PDF|Estrarre immagini PDF|استخراج الصور من PDF|Извлечь изображения PDF|PDF से चित्र निकालें
-batch-convert|Dateien stapelweise konvertieren|Conversion de fichiers par lots|Conversión de archivos por lotes|Conversão de arquivos em lote|Conversione file in serie|تحويل الملفات دفعة واحدة|Пакетный конвертер файлов|बैच फ़ाइल कन्वर्टर
+batch-convert|Audio und Video stapelweise konvertieren|Conversion audio et vidéo par lot|Conversión de audio y vídeo por lotes|Conversão de áudio e vídeo em lote|Conversione audio e video in batch|تحويل ملفات الصوت والفيديو دفعة واحدة|Пакетное преобразование аудио и видео|बैच ऑडियो और वीडियो कन्वर्टर
