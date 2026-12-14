@@ -93,6 +93,34 @@ def word_layout(doc,opts,auto_report=None):
                 images+=1
                 if images>80 or pixels>16_000_000:raise ValueError('Image budget')
                 events.append((rect.y0,rect.x0,'image',None,rect))
+        # Vector artwork (icons, logos, charts) is neither text nor an embedded image:
+        # render clusters of drawings that are not table borders or backgrounds behind text.
+        if scan_text is None:
+            occupied=[e[4] for e in events if e[2] in ('table','image')]
+            shapes=[fitz.Rect(dr['rect']) for dr in p.get_drawings()]
+            shapes=[r for r in shapes if not r.is_empty and min(r.width,r.height)>=2
+                    and not any((r & o).get_area()>=.5*r.get_area() for o in occupied)]
+            clusters=[]
+            for r in shapes:
+                hit=next((c for c in clusters if (c+(-4,-4,4,4)).intersects(r)),None)
+                if hit is not None:hit.include_rect(r)
+                else:clusters.append(fitz.Rect(r))
+            merged=True
+            while merged:
+                merged=False
+                for i in range(len(clusters)):
+                    for j in range(i+1,len(clusters)):
+                        if (clusters[i]+(-4,-4,4,4)).intersects(clusters[j]):
+                            clusters[i].include_rect(clusters[j]);del clusters[j];merged=True;break
+                    if merged:break
+            lines=[e[4] for e in events if e[2]=='line'];page_area=max(p.rect.get_area(),1)
+            for rect in clusters:
+                rect=rect&p.rect
+                # Never duplicate editable text inside the picture, and skip full-page fills.
+                if rect.is_empty or rect.get_area()>=.8*page_area or any((rect & l).get_area()>.5 for l in lines):continue
+                images+=1
+                if images>80:raise ValueError('Image budget')
+                events.append((rect.y0,rect.x0,'image',None,rect))
         if not 144<=p.rect.width<=1584 or not 144<=p.rect.height<=1584:raise ValueError('Unsupported Word page size')
         sec=d.sections[0] if index==0 else d.add_section(WD_SECTION_START.NEW_PAGE)
         sec.orientation=WD_ORIENT.LANDSCAPE if p.rect.width>p.rect.height else WD_ORIENT.PORTRAIT
